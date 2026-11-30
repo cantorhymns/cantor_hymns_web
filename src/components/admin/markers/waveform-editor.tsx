@@ -154,11 +154,12 @@ export function WaveformEditor({
       prevRecordingIdRef.current = recording.id;
       setMarkers(recording.markers || []);
       setLyricsMapping(recording.lyricsMapping || []);
+      setDuration(recording.audioLength || 0);
       setUndoStack([]);
       setRedoStack([]);
       setHasUnsavedChanges(false);
     }
-  }, [recording.id]);
+  }, [recording.id, recording.audioLength]);
 
   // Warn user if navigating away or closing window with unsaved marker changes
   useEffect(() => {
@@ -454,7 +455,7 @@ export function WaveformEditor({
     const ws = wavesurferRef.current;
     if (!plugin || !ws) return;
 
-    const totalDur = ws.getDuration() || duration;
+    const totalDur = ws.getDecodedData()?.duration || ws.getDuration() || duration;
     // CRITICAL: Never add regions before audio is decoded and total duration > 0,
     // otherwise WaveSurfer calculates (start / 0) and collapses all markers to 00:00.00!
     if (!totalDur || totalDur <= 0 || isNaN(totalDur)) return;
@@ -598,7 +599,7 @@ export function WaveformEditor({
 
               const wrapper = ws.getWrapper();
               const fullWidth = wrapper ? wrapper.scrollWidth : Math.max(1, sc ? sc.scrollWidth : 1000);
-              const totalDuration = ws.getDuration() || duration || 1;
+              const totalDuration = ws.getDecodedData()?.duration || ws.getDuration() || duration || 1;
               const pxPerSecond = fullWidth / totalDuration;
 
               const deltaTime = deltaX / Math.max(0.001, pxPerSecond);
@@ -753,7 +754,7 @@ export function WaveformEditor({
   const syncScrollToCenter = useCallback((time: number) => {
     const ws = wavesurferRef.current;
     if (!ws) return;
-    const dur = ws.getDuration() || durationRef.current;
+    const dur = ws.getDecodedData()?.duration || ws.getDuration() || durationRef.current;
     if (dur <= 0) return;
     const sc = getScrollContainer(ws);
     if (!sc) return;
@@ -857,12 +858,13 @@ export function WaveformEditor({
     const sc = getScrollContainer(ws);
     const wrapper = ws.getWrapper();
     const fullWidth = wrapper ? wrapper.scrollWidth : Math.max(1, sc ? sc.scrollWidth : 1000);
-    const pxPerSec = fullWidth / Math.max(1, duration);
+    const effectiveDur = ws.getDecodedData()?.duration || ws.getDuration() || duration;
+    const pxPerSec = fullWidth / Math.max(1, effectiveDur);
 
     // Scrubbing left (deltaX < 0) advances audio forward
     // Scrubbing right (deltaX > 0) rewinds audio backward
     const timeChange = -deltaX / Math.max(0.001, pxPerSec);
-    const newTime = Math.max(0, Math.min(duration, scrubStartRef.current.time + timeChange));
+    const newTime = Math.max(0, Math.min(effectiveDur, scrubStartRef.current.time + timeChange));
 
     ws.setTime(newTime);
     setCurrentTime(newTime);
@@ -900,7 +902,8 @@ export function WaveformEditor({
 
       const currentScroll = sc ? sc.scrollLeft : 0;
       const audioPixel = currentScroll + clickXInContainer;
-      const targetTime = Math.max(0, Math.min(duration, (audioPixel / fullWidth) * duration));
+      const effectiveDur = ws.getDecodedData()?.duration || ws.getDuration() || duration;
+      const targetTime = Math.max(0, Math.min(effectiveDur, (audioPixel / fullWidth) * effectiveDur));
 
       ws.setTime(targetTime);
       setCurrentTime(targetTime);
@@ -972,6 +975,8 @@ export function WaveformEditor({
       cursorWidth: 0,
       height: 130,
       minPxPerSec: zoomLevel,
+      sampleRate: 22050,
+      backend: 'WebAudio',
       plugins: [regionsPlugin, timelinePlugin],
       dragToSeek: false,
       interact: false,
@@ -990,7 +995,7 @@ export function WaveformEditor({
       if (isDisposed) return;
       setIsAudioReady(true);
       setAudioLoadError(null);
-      const audioDur = ws.getDuration();
+      const audioDur = ws.getDecodedData()?.duration || ws.getDuration();
       if (audioDur > 0) {
         durationRef.current = audioDur;
         setDuration(audioDur);
@@ -1081,7 +1086,13 @@ export function WaveformEditor({
         }
         const blob = await res.blob();
         if (isDisposed || abortCtrl.signal.aborted) return;
-        await ws.loadBlob(blob, undefined, durationRef.current > 0 ? durationRef.current : undefined);
+        const audioBlob =
+          blob.type && blob.type.startsWith('audio/')
+            ? blob
+            : new Blob([blob], { type: 'audio/mpeg' });
+        // Do NOT pass custom duration as 3rd argument: let WaveSurfer await WebAudio decode
+        // and derive exact sample-accurate duration from the decoded PCM AudioBuffer.
+        await ws.loadBlob(audioBlob);
       } catch (err: any) {
         if (isDisposed || abortCtrl.signal.aborted || err?.name === 'AbortError') return;
         console.error('Failed to load audio blob into WaveSurfer:', err);

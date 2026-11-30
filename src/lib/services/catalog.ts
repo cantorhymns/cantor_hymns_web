@@ -9,7 +9,7 @@ export interface Catalog {
   hymns: Hymn[];
 }
 
-const STORAGE_CACHE_KEY = 'cantor_hymns_catalog_cache_v13';
+const STORAGE_CACHE_KEY = 'cantor_hymns_catalog_cache_v20';
 export const FIREBASE_STORAGE_CATALOG_URL =
   'https://firebasestorage.googleapis.com/v0/b/studio-127742305-c9528.firebasestorage.app/o/data%2Fcatalog.json?alt=media';
 
@@ -44,6 +44,15 @@ export function updateCatalog(newCatalog: Catalog) {
   if (!newCatalog || !Array.isArray(newCatalog.hymns) || !Array.isArray(newCatalog.genres)) {
     return;
   }
+  newCatalog.hymns.forEach((h: any) => {
+    const hasValues = (v: unknown) =>
+      Array.isArray(v) ? v.length > 0 : typeof v === 'string' && v.trim().length > 0;
+    const raw =
+      (hasValues(h.genreId) ? h.genreId : undefined) ??
+      (hasValues(h.genreIds) ? h.genreIds : undefined) ??
+      (hasValues(h.genres) ? h.genres : undefined);
+    h.genreId = Array.isArray(raw) ? raw : typeof raw === 'string' && raw ? [raw] : [];
+  });
   activeCatalog = newCatalog;
   genresMap = new Map<string, Genre>(activeCatalog.genres.map(g => [g.id, g]));
   cantorsMap = new Map<string, Cantor>(activeCatalog.cantors.map(c => [c.id, c]));

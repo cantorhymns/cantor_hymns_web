@@ -38,10 +38,31 @@ export async function exportFirestore(customBackupDir?: string) {
       const snap = await getDocs(colRef);
       
       const docs = snap.docs
-        .map(doc => ({
-          id: doc.id,
-          ...doc.data()
-        }))
+        .map(doc => {
+          const raw = doc.data() as any;
+          if (colName === 'hymns') {
+            const nonEmpty = (v: unknown) =>
+              Array.isArray(v) ? v.length > 0 : typeof v === 'string' && v.trim().length > 0;
+            const rawGenreId =
+              (nonEmpty(raw.genreId) ? raw.genreId : undefined) ??
+              (nonEmpty(raw.genreIds) ? raw.genreIds : undefined) ??
+              (nonEmpty(raw.genres) ? raw.genres : undefined);
+            raw.genreId = Array.isArray(rawGenreId)
+              ? rawGenreId
+              : typeof rawGenreId === 'string' && rawGenreId
+              ? [rawGenreId]
+              : [];
+            delete raw.genres;
+            delete raw.genreIds;
+            if (raw.genreId.length === 0) {
+              console.warn(`⚠️ Hymn "${doc.id}" has empty genreId and will not appear in any season.`);
+            }
+          }
+          return {
+            id: doc.id,
+            ...raw
+          };
+        })
         .filter(doc => {
           if (colName === 'genres') {
             const g = doc as any;

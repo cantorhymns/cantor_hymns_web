@@ -30,6 +30,20 @@ export async function uploadCatalogToStorage() {
   const buffer = fs.readFileSync(catalogPath);
   console.log(`Read catalog.json (${(buffer.length / 1024).toFixed(1)} KB)`);
 
+  // Validate catalog schema before pushing to CDN
+  const parsed = JSON.parse(buffer.toString('utf-8'));
+  const invalidHymns = (parsed.hymns || []).filter(
+    (h: any) => !h.name || !Array.isArray(h.genreId) || h.genreId.length === 0
+  );
+  if (invalidHymns.length > 0) {
+    throw new Error(
+      `Catalog validation failed: ${invalidHymns.length} hymn(s) missing name or genreId: ${invalidHymns
+        .map((h: any) => h.id)
+        .join(', ')}`
+    );
+  }
+  console.log(`✅ Catalog schema validated (${parsed.hymns.length} hymns, all have valid genreId).`);
+
   const storageRef = ref(storage, 'data/catalog.json');
   await uploadBytes(storageRef, buffer, {
     contentType: 'application/json; charset=utf-8',

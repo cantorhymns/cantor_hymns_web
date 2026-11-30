@@ -92,24 +92,9 @@ export async function compileAndPublishCatalog(
 
     const recMarkers: number[] = Array.isArray(rec.markers) ? rec.markers : [];
     const recMode = recMarkers.length > 0 ? 'learn' : (rec.mode || 'learn');
-    const markersUrl = rec.markersUrl || `markers/${rec.cantorId}/${rec.id}_markers.txt`;
-
-    // Ensure Firebase Storage has the markers.txt and lyrics_markers.txt files
-    if (recMarkers.length > 0) {
-      try {
-        const markersText = recMarkers.map(m => Number(m).toFixed(2)).join('\n') + '\n';
-        const markersBlob = new Blob([markersText], { type: 'text/plain; charset=utf-8' });
-        await uploadBytes(ref(storage, markersUrl), markersBlob, { contentType: 'text/plain; charset=utf-8' });
-
-        if (Array.isArray(rec.lyricsMapping) && rec.lyricsMapping.length > 0) {
-          const mappingUrl = rec.lyricsMappingUrl || markersUrl.replace('_markers.txt', '_lyrics_markers.txt');
-          const mappingBlob = new Blob([rec.lyricsMapping.join('\n') + '\n'], { type: 'text/plain; charset=utf-8' });
-          await uploadBytes(ref(storage, mappingUrl), mappingBlob, { contentType: 'text/plain; charset=utf-8' });
-        }
-      } catch (uploadErr) {
-        console.warn(`Could not sync storage marker file for ${rec.id}:`, uploadErr);
-      }
-    }
+    // NOTE: markers.txt / lyrics_markers.txt are no longer mirrored to Storage here.
+    // `markers` / `lyricsMapping` inline below are the only source the player and
+    // Waveform Studio read; see .agents/skills/cantor-agent/SKILL.md "Inline Storage First".
 
     recordingsByHymn.get(hymnId)!.push({
       id: rec.id,
@@ -119,7 +104,6 @@ export async function compileAndPublishCatalog(
       audioUrl: rec.audioUrl,
       audioLength: rec.audioLength || 0,
       active: rec.active !== false,
-      markersUrl,
       markers: recMarkers,
       lyricsMapping: rec.lyricsMapping || [],
       cantor: {
@@ -138,11 +122,17 @@ export async function compileAndPublishCatalog(
     const data = d.data() as any;
     const hymnRecordings = recordingsByHymn.get(d.id) || [];
     const fallbackHymn = fallbackHymnsMap.get(d.id);
+    const rawGenreId = data.genreIds || data.genreId || fallbackHymn?.genreId || [];
+    const normalizedGenreId = Array.isArray(rawGenreId)
+      ? rawGenreId
+      : typeof rawGenreId === 'string' && rawGenreId
+      ? [rawGenreId]
+      : [];
     return {
       id: d.id,
       name: data.name,
       description: data.description || fallbackHymn?.description || '',
-      genreId: data.genreIds || data.genreId || fallbackHymn?.genreId || [],
+      genreId: normalizedGenreId,
       subGenreId: data.subGenreId || fallbackHymn?.subGenreId || {},
       lyricsCoptic: data.lyricsCoptic || data.lyricsCopticUrl || fallbackHymn?.lyricsCoptic || '',
       lyricsEnglish: data.lyricsEnglish || data.lyricsEnglishUrl || fallbackHymn?.lyricsEnglish || '',

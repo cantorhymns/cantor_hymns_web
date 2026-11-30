@@ -2,6 +2,8 @@
 
 This file serves as the persistent "memory" for AI development sessions across multiple devices. Whenever starting a new session, review this file to understand the current state, configuration details, and next tasks.
 
+> **Shared memory (Antigravity + Claude Code):** This file and `.agents/skills/cantor-agent/SKILL.md` are the single source of truth for both AI tools. Claude Code loads them through `CLAUDE.md` imports. Whichever tool you are, record new rules, decisions and status updates **here**, keep wording tool-neutral, and don't duplicate rules into tool-specific files.
+
 ## Primary Persona & Scope: CantorAgent
 This agent session is strictly dedicated to **CantorAgent** data and media operations:
 1. **Hymn Ingestion & Cataloging**: Clean hymn naming conventions (e.g. numbered series without opening lyrics), liturgical genre/subgenre structure preservation (`subGenre:<Name>` in `genres.json`), and strict prohibition against auto-generating or fabricating descriptions for any season, cantor, or hymn (descriptions must always be empty `""` unless explicitly supplied by the user).
@@ -28,7 +30,8 @@ This agent session is strictly dedicated to **CantorAgent** data and media opera
   1. **Cloud Firestore (Live Admin DB)**: Powering Waveform Studio, Hymn Editor, Seasons Manager, and Users/Permissions. Queried live in admin.
   2. **Static Edge CDN & JSON Catalog (`data/catalog.json`)**: High-speed edge cached copy serving public Web player and Mobile apps offline bundle.
   - **CRITICAL - ZERO SPLIT-BRAIN LAW**: When modifying markers, lyrics, subgenres, or hymn metadata, **NEVER bypass Cloud Firestore**. Firestore is the primary source of truth; local files and the CDN `catalog.json` are downstream projections. If Cloud Firestore is not updated, Cantor Studio will display stale data and any subsequent admin publish will overwrite CDN changes!
-- **Media Storage**: Firebase Storage (audio tracks as `.mp3`, markers as `.txt`, lyrics as `.md`, catalog as `.json`)
+- **Media Storage**: Firebase Storage (audio tracks as `.mp3`, lyrics as `.md`, catalog as `.json`). Markers/lyrics-mapping are NOT stored as `.txt` in Storage anymore —
+  `staging/markers/**/*.txt` is a transient local staging input only; it gets parsed into the inline `markers`/`lyricsMapping` arrays on the recording doc and discarded. Same for genre `content` (inline string, no `.txt` mirror).
 - **AI Integration**: Genkit (`@genkit-ai/googleai`) using Gemini-2.5-flash
 
 ## Device-Specific Configuration Quirks
@@ -67,6 +70,19 @@ This agent session is strictly dedicated to **CantorAgent** data and media opera
    - **Spoken Intros**: Trim spoken Arabic announcements (e.g. *"الرومي الأول: يقال بعد..."*) from archival recordings, maintaining a clean `0.5s` lead-in before chanting.
    - **Titles & Descriptions (Strict Rule)**: Never auto-generate or invent descriptions for seasons, cantors, or hymns. All descriptions must remain empty (`""`) unless the user explicitly provides the exact description text. For sequential series (e.g. Roumi 1–9, Mo'aqab 1–9), keep titles concise (e.g. `"Roumi 1"`) without opening lyrics.
 
+## Workspace & Mobile App
+- The workspace root is the `dev/` folder (not a git repo) with two separate repos: `cantor_hymns_web/` (this repo: website, admin portal, all data/publishing scripts) and `cantor_hymns_mobile/` (github.com/cantorhymns/cantor_hymns_mobile). Run git commands inside the right repo; never `git push` in either.
+- **Mobile stack**: Expo SDK 58, expo-router (typed routes), React Native 0.88 (new architecture, React Compiler), React 19, expo-audio, Firebase JS SDK, AsyncStorage. App name "Cantor", bundle id/package `com.cantorhymns.app`, scheme `cantorhymns`, EAS project `89b7f2de-f53a-4fca-9ea9-03f0d73da8cd`.
+- **Mobile layout**: `app/` routes (`(tabs)/` index/explore/favorites, `genre/[id]`, `hymn/[id]` player, `cantor-cloud`, `search`, `settings`); `src/context/AudioContext.tsx` (playback + lock screen/CarPlay Now Playing); `src/services/` (`api.ts` catalog loading, `audioCache.ts`, `favorites.ts`, `cantorPreferences.ts`); `src/data/*.json` (bundled offline catalog, written only by this repo's publishing scripts, never hand-edited).
+- **Mobile commands**: `npx expo start`; `npm run ios` / `npm run android`; `npm run lint`; `npx tsc --noEmit`; `eas build -p ios --profile production` then `eas submit -p ios` (build numbers auto-increment remotely).
+- **Parallel code across the two apps.** Player, lyrics and catalog changes usually need doing in both:
+  - Player: web `src/components/hymn-player.tsx` ↔ mobile `app/hymn/[id].tsx` + `src/context/AudioContext.tsx`
+  - Catalog loading: web `src/lib/services/catalog.ts` ↔ mobile `src/services/api.ts`
+  - Types: web `src/lib/types.ts` ↔ mobile `src/types/`
+  - CantorCloud, search and settings exist in both.
+- Catalog schema changes must keep older mobile builds working.
+- After code changes: web `npm run typecheck`; mobile `npx tsc --noEmit` and `npm run lint`.
+
 ## Current Project Status
 - [x] Web app migrated from Firebase Studio export
 - [x] Dependencies installed successfully
@@ -89,6 +105,14 @@ This agent session is strictly dedicated to **CantorAgent** data and media opera
 - [x] Added 4 Kiahk distribution hymns (`Je Efesmaroout (Weekdays)`, `Ti Parthenos (Weekdays)`, `Je Efesmaroout (Weekends)`, `Ef-Emepsha Ghar (Weekends)`) with complete 3-language lyrics, organized directly under Kiahk `subGenre:Liturgy` following Psalm 150, and published live to edge CDN catalog
 
 ## Next Steps / Backlog
+0. **[IN PROGRESS] `.txt`-file cleanup — resume in Claude Code, not Cowork**: We're removing the legacy "markers/lyrics stored as `.txt` in Firebase Storage" pattern now that markers/lyricsMapping/genre.content are inline-first (see "Inline Storage First" in `.agents/skills/cantor-agent/SKILL.md`). Started in a Cowork session that couldn't reach Firestore (no network in that sandbox); resuming here because Claude Code has real network + the real node_modules.
+   - **Done** (already edited, typecheck passes): `src/scripts/publish-hymn.ts` no longer uploads `_markers.txt`/`_lyrics_markers.txt` to Storage or writes `markersUrl`/`lyricsMappingUrl` on new recordings. `src/lib/publish-catalog.ts`'s `compileAndPublishCatalog` (used by Admin Portal's "Publish to CDN") no longer re-uploads `.txt` mirrors or re-writes `markersUrl` into `catalog.json` on every publish — this was the actual root cause of the field resurfacing. `SKILL.md` and this file already state the new rule.
+   - **Still to do** (needs real Firestore access — run `npm run db:backup` first):
+     1. Migrate 16 straggler recordings that are *still only* on `markersUrl` `.txt` in Storage (no inline `markers` at all): `cantor-tharwat_{avechnon, ethvetee-general-funeral, ethvetee-good-friday, mournful-tai-shouri, mournful-ti-shouri, omonogenees, pek-ethronos, phai-etaf-enf, praxis-response-lazarus-saturday, verses-of-cymbals-lazarus-saturday}` and `hics_{genethlion, je-efesmaroout-lent-weekdays, kata-ni-khoros, mournful-tai-shouri, omonogenees, pi-mairomi}`. Fetch each `markersUrl` from Storage (reuse the fetch logic in `src/scripts/migrate-catalog-to-firestore.ts`) and inline the result as `markers` on the recording doc via `setDoc(..., {merge:true})` (same pattern as `src/scripts/update-markers.ts`). They have no `lyricsMappingUrl` either, so leave `lyricsMapping: []`.
+     2. Strip the now-redundant `markersUrl`/`lyricsMappingUrl` fields from every recording doc in Firestore (89 recordings currently carry both the legacy URL fields and the inline arrays) — once step 1 lands, all recordings will have inline data, so these fields are pure dead weight.
+     3. Strip the unused `contentUrl` field from every genre doc in Firestore (all 7 genres already have `content` populated inline; nothing reads `contentUrl` anymore except the dead fallback in `useOrderedHymns.ts`, which can stay as defensive code).
+     4. Rebuild `data/catalog.json` from Firestore, sync across all 4 mirrors (`data/`, `src/data/`, `public/data/`, `../cantor_hymns_mobile/src/data/`), and push to the CDN (`npm run catalog:push` or the Admin Portal "Publish to CDN" button) to confirm the legacy fields are gone end-to-end.
+   - **Intentionally left alone**: `staging/markers/**/*.txt` (transient ingestion inputs, fine as-is) and the one-off historical scripts (`add-roumi-moaqab-all.ts`, `add-doxology-1-kiahk.ts`, `sync-kiahk-distribution-to-firestore.ts`) that still reference `genres/content/*.txt` — they already ran and won't run again, so editing them wouldn't change anything live.
 1. **Test Lock Screen Controls**: Run local build / Expo to test Lock Screen player widget and car audio playback.
 2. **App Store Review & Release**: Complete App Store submission (Age rating, contact info, screenshots).
 3. **CarPlay Entitlement (v1.1 Roadmap)**: Request Apple CarPlay Audio Entitlement on developer.apple.com for car dashboard app icon.

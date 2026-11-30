@@ -124,142 +124,7 @@ function useLyricContent(path?: string) {
   return { content, isLoading, error };
 }
 
-function useMarkersFile(path?: string) {
-    const [marks, setMarks] = useState<number[]>([]);
-    const [isLoading, setIsLoading] = useState(false);
-    const [error, setError] = useState<string | null>(null);
-  
-    const { firebaseApp } = useFirebase();
-    const storage = useMemo(() => (firebaseApp ? getStorage(firebaseApp) : null), [firebaseApp]);
-  
-    useEffect(() => {
-      if (!path || !storage) {
-        setMarks([]);
-        setIsLoading(false);
-        setError(null);
-        return;
-      }
-  
-      let isCancelled = false;
-      const fetchContent = async () => {
-        setIsLoading(true);
-        setError(null);
-        try {
-          const storageRef = ref(storage, path);
-          const url = await getDownloadURL(storageRef);
-          const response = await fetch(url);
-          if (!response.ok) {
-              throw new Error(`Markers file request failed with status ${response.status}`);
-          }
-          const textContent = (await response.text()).trim();
-          if (!isCancelled) {
-            if (textContent) {
-              const parsedMarks = textContent.split(/[\s,]+/).map(Number).filter(n => !isNaN(n));
-              setMarks(parsedMarks);
-            } else {
-              setMarks([]);
-            }
-          }
-        } catch (e: any) {
-          if (!isCancelled) {
-            const isNotFound =
-              e.code === 'storage/object-not-found' ||
-              e.message?.includes('storage/object-not-found') ||
-              e.message?.includes('object-not-found');
-            if (isNotFound) {
-              setMarks([]);
-              setError(null);
-            } else {
-              setError(e.message || 'Failed to fetch markers');
-              setMarks([]);
-            }
-          }
-        } finally {
-          if (!isCancelled) {
-            setIsLoading(false);
-          }
-        }
-      };
-  
-      fetchContent();
-  
-      return () => {
-        isCancelled = true;
-      };
-    }, [path, storage]);
-  
-    return { marks, isLoading, error };
-  }
 
-function useLyricsMappingFile(path?: string) {
-  const [mapping, setMapping] = useState<number[]>([]);
-  const [isLoading, setIsLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-
-  const { firebaseApp } = useFirebase();
-  const storage = useMemo(() => (firebaseApp ? getStorage(firebaseApp) : null), [firebaseApp]);
-
-  useEffect(() => {
-    if (!path || !storage) {
-      setMapping([]);
-      setIsLoading(false);
-      setError(null);
-      return;
-    }
-
-    let isCancelled = false;
-    const fetchContent = async () => {
-      setIsLoading(true);
-      setError(null);
-      try {
-        const storageRef = ref(storage, path);
-        const url = await getDownloadURL(storageRef);
-        const response = await fetch(url);
-        if (!response.ok) {
-            throw new Error(`Lyrics mapping file request failed with status ${response.status}`);
-        }
-        const textContent = (await response.text()).trim();
-        if (!isCancelled) {
-          if (textContent) {
-            // Split by line and parse each line as a number.
-            const parsedMapping = textContent.split(/\r?\n/).map(line => {
-              const num = parseInt(line.trim(), 10);
-              return isNaN(num) ? -1 : num;
-            });
-            setMapping(parsedMapping);
-          } else {
-            setMapping([]);
-          }
-        }
-      } catch (e: any) {
-        if (!isCancelled) {
-          const isNotFound = e.code === 'storage/object-not-found' || 
-                             e.message?.includes('storage/object-not-found') || 
-                             e.message?.includes('object-not-found');
-          if (isNotFound) {
-            // Silently ignore if mapping file does not exist
-            setMapping([]);
-          } else {
-            setError(e.message || 'Failed to fetch lyrics mapping');
-            setMapping([]);
-          }
-        }
-      } finally {
-        if (!isCancelled) {
-          setIsLoading(false);
-        }
-      }
-    };
-
-    fetchContent();
-
-    return () => {
-      isCancelled = true;
-    };
-  }, [path, storage]);
-
-  return { mapping, isLoading, error };
-}
 
 
 const LyricsDisplay = ({
@@ -594,30 +459,7 @@ export function HymnPlayer({
   const [audioError, setAudioError] = useState<string | null>(null);
   const [isLoadingAudio, setIsLoadingAudio] = useState(false);
 
-  const hasInlineMarks = Array.isArray((currentRecording as any)?.markers) && (currentRecording as any).markers.length > 0;
-  const hasInlineMapping = Array.isArray((currentRecording as any)?.lyricsMapping) && (currentRecording as any).lyricsMapping.length > 0;
-  const isLearnMode = currentRecording?.mode === 'learn' || hasInlineMarks;
-
-  const { marks: loadedMarks, isLoading: isLoadingMarks, error: marksError } = useMarkersFile(
-    (!hasInlineMarks && currentRecording?.markersUrl) ? currentRecording.markersUrl : undefined
-  );
-
-  const lyricsMappingUrl = useMemo(() => {
-    if (!currentRecording || hasInlineMapping) {
-      return undefined;
-    }
-    if (currentRecording.lyricsMappingUrl) {
-      return currentRecording.lyricsMappingUrl;
-    }
-    // Automatically derive the lyrics markers path from markersUrl
-    // e.g., "markers/cantor/hymn_markers.txt" -> "markers/cantor/hymn_lyrics_markers.txt"
-    if (currentRecording.markersUrl) {
-      return currentRecording.markersUrl.replace('_markers.txt', '_lyrics_markers.txt');
-    }
-    return undefined;
-  }, [currentRecording, hasInlineMapping]);
-
-  const { mapping: lyricsMapping, isLoading: isLoadingMapping } = useLyricsMappingFile(lyricsMappingUrl);
+  const isLearnMode = currentRecording?.mode === 'learn' || (Array.isArray((currentRecording as any)?.markers) && (currentRecording as any).markers.length > 0);
 
   const isPlayerDisabled = !audioSrc || !!audioError;
   const [isPlaying, setIsPlaying] = useState(false);
@@ -653,16 +495,16 @@ export function HymnPlayer({
     if (Array.isArray(inlineMarks) && inlineMarks.length > 0) {
       return [...inlineMarks].sort((a, b) => a - b);
     }
-    return [...(loadedMarks || [])].sort((a, b) => a - b);
-  }, [currentRecording, loadedMarks]);
+    return [];
+  }, [currentRecording]);
 
   const effectiveLyricsMapping = useMemo(() => {
     const inlineMapping = (currentRecording as any)?.lyricsMapping;
     if (Array.isArray(inlineMapping) && inlineMapping.length > 0) {
       return inlineMapping;
     }
-    return lyricsMapping || [];
-  }, [currentRecording, lyricsMapping]);
+    return [];
+  }, [currentRecording]);
   
   useEffect(() => {
     if (hymn && hymn.recordings && hymn.recordings.length > 0) {
@@ -1087,7 +929,7 @@ export function HymnPlayer({
     if ((!currentRecording?.audioLength || currentRecording.audioLength <= 0) && isFinite(audio.duration)) {
         setDuration(audio.duration);
     }
-    if (pendingCantorSwitchMarkerIdxRef.current !== null && !isLoadingMarks) {
+    if (pendingCantorSwitchMarkerIdxRef.current !== null) {
         const targetIdx = pendingCantorSwitchMarkerIdxRef.current;
         const targetTime =
             targetIdx >= 0 && targetIdx < sortedMarks.length && typeof sortedMarks[targetIdx] === 'number'
@@ -1107,7 +949,7 @@ export function HymnPlayer({
 
   useEffect(() => {
     const audio = audioRef.current;
-    if (!audio || pendingCantorSwitchMarkerIdxRef.current === null || isLoadingMarks || !audioSrc) return;
+    if (!audio || pendingCantorSwitchMarkerIdxRef.current === null || !audioSrc) return;
     if (audio.readyState >= 1) {
       const targetIdx = pendingCantorSwitchMarkerIdxRef.current;
       const targetTime =
@@ -1122,7 +964,7 @@ export function HymnPlayer({
         audio.play().catch(() => {});
       }
     }
-  }, [sortedMarks, isLoadingMarks, audioSrc]);
+  }, [sortedMarks, audioSrc]);
 
   const handleCanPlay = useCallback(() => {
     const audio = audioRef.current;
@@ -1256,7 +1098,7 @@ export function HymnPlayer({
   }
   
   const showControls = isLearnMode || sortedMarks.length > 0;
-  const showLoadingSpinner = isLoadingAudio || (showControls && isLoadingMarks);
+  const showLoadingSpinner = isLoadingAudio;
 
   return (
     <>
@@ -1533,13 +1375,7 @@ export function HymnPlayer({
                   <p className="text-sm text-muted-foreground max-w-xs">{audioError}</p>
               </div>
           )}
-          {marksError && !isLoadingMarks && (
-               <div className="absolute inset-0 bg-background/80 backdrop-blur-sm flex flex-col items-center justify-center text-center p-4">
-                    <XCircle className="h-10 w-10 text-destructive mb-4" />
-                    <p className="text-lg font-semibold text-destructive">Markers Failed to Load</p>
-                    <p className="text-sm text-muted-foreground max-w-xs">{marksError}</p>
-                </div>
-          )}
+
         </CardContent>
       </Card>
       {lyricsVisible && hasAnyLyrics && (

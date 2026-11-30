@@ -275,55 +275,13 @@ function MarkerStudioContent() {
             ? (activeRec as any).marks
             : [];
 
-        if (finalMarkers.length === 0 && activeRec.markersUrl) {
-          try {
-            const mRef = ref(storage, activeRec.markersUrl);
-            const mUrl = await getDownloadURL(mRef);
-            const mRes = await fetch(mUrl);
-            if (mRes.ok) {
-              const text = await mRes.text();
-              finalMarkers = text
-                .split(/\r?\n/)
-                .map(l => parseFloat(l.trim()))
-                .filter(val => !isNaN(val) && val >= 0)
-                .sort((a, b) => a - b);
-            }
-          } catch (mErr) {
-            console.warn('Could not load markers from storage:', mErr);
-          }
-        }
+
 
         // 3. Resolve Lyrics Mapping if missing from doc
         let finalLyricsMapping: number[] =
           activeRec.lyricsMapping && activeRec.lyricsMapping.length > 0
             ? activeRec.lyricsMapping
             : [];
-
-        const mappingPath =
-          activeRec.lyricsMappingUrl ||
-          (activeRec.markersUrl
-            ? activeRec.markersUrl.replace('_markers.txt', '_lyrics_markers.txt')
-            : undefined);
-
-        if (finalLyricsMapping.length === 0 && mappingPath) {
-          try {
-            const lmRef = ref(storage, mappingPath);
-            const lmUrl = await getDownloadURL(lmRef);
-            const lmRes = await fetch(lmUrl);
-            if (lmRes.ok) {
-              const text = await lmRes.text();
-              finalLyricsMapping = text
-                .split(/\r?\n/)
-                .filter(l => l.trim().length > 0)
-                .map(l => {
-                  const num = parseInt(l.trim(), 10);
-                  return isNaN(num) ? -1 : num;
-                });
-            }
-          } catch (lmErr) {
-            // Silently ignore if mapping file does not exist in storage
-          }
-        }
 
         const mergedRec: FirestoreRecording = {
           ...activeRec,
@@ -761,24 +719,7 @@ function MarkerStudioContent() {
         updatedAt: serverTimestamp(),
       });
 
-      // Also persist markers.txt and lyrics_markers.txt directly to Firebase Storage for mobile app and CDN compatibility
-      if (firebaseApp) {
-        try {
-          const storage = getStorage(firebaseApp);
-          const markersPath = currentRecording.markersUrl || `markers/${currentRecording.cantorId}/${currentRecording.id}_markers.txt`;
-          const markersText = markers.map(m => m.toFixed(2)).join('\n') + '\n';
-          const markersBlob = new Blob([markersText], { type: 'text/plain; charset=utf-8' });
-          await uploadBytes(ref(storage, markersPath), markersBlob, { contentType: 'text/plain; charset=utf-8' });
 
-          if (lyricsMapping.length > 0) {
-            const mappingPath = currentRecording.lyricsMappingUrl || markersPath.replace('_markers.txt', '_lyrics_markers.txt');
-            const mappingBlob = new Blob([lyricsMapping.join('\n') + '\n'], { type: 'text/plain; charset=utf-8' });
-            await uploadBytes(ref(storage, mappingPath), mappingBlob, { contentType: 'text/plain; charset=utf-8' });
-          }
-        } catch (storageErr) {
-          console.warn('Could not upload markers text file to storage:', storageErr);
-        }
-      }
 
       // Update local recordings state
       setRecordings(prev =>

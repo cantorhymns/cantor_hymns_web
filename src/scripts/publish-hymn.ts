@@ -78,21 +78,11 @@ export async function publishHymnToCatalog(options: PublishOptions) {
     });
   }
 
-  if (cantorId && markersFilePath && fs.existsSync(markersFilePath)) {
-    allUploads.push({
-      localPath: markersFilePath,
-      storagePath: `markers/${cantorId}/${cantorId}_${hymnId}_markers.txt`,
-      contentType: 'text/plain',
-    });
-  }
-
-  if (cantorId && lyricsMappingFilePath && fs.existsSync(lyricsMappingFilePath)) {
-    allUploads.push({
-      localPath: lyricsMappingFilePath,
-      storagePath: `markers/${cantorId}/${cantorId}_${hymnId}_lyrics_markers.txt`,
-      contentType: 'text/plain',
-    });
-  }
+  // NOTE: markers.txt / lyrics_markers.txt are intentionally NOT uploaded to Firebase
+  // Storage anymore. They are transient local staging inputs only (see staging/markers/);
+  // once parsed below, their data lives exclusively as the inline `markers` /
+  // `lyricsMapping` arrays on the recording doc + catalog.json. See
+  // .agents/skills/cantor-agent/SKILL.md "Inline Storage First".
 
   // Perform Firebase Storage uploads
   if (allUploads.length > 0) {
@@ -212,8 +202,6 @@ export async function publishHymnToCatalog(options: PublishOptions) {
       hymnId,
       cantorId,
       audioUrl: `tracks/${cantorId}/${recordingId}.mp3`,
-      markersUrl: `markers/${cantorId}/${recordingId}_markers.txt`,
-      lyricsMappingUrl: `markers/${cantorId}/${recordingId}_lyrics_markers.txt`,
       audioLength: audioLength !== undefined ? audioLength : (existingRec?.audioLength || 0),
       markers: parsedMarkers.length > 0 ? parsedMarkers : (existingRec?.markers || []),
       lyricsMapping: parsedLyricsMapping.length > 0 ? parsedLyricsMapping : (existingRec?.lyricsMapping || []),

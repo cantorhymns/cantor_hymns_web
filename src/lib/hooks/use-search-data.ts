@@ -33,7 +33,12 @@ export function useSearchData() {
       const cantor = cantorsMap.get(recording.cantorId);
 
       if (hymn && cantor) {
-        const genreNames = (hymn.genreId || []).map(id => genresMap.get(id)?.name).filter(Boolean) as string[];
+        const genreIdList = Array.isArray(hymn.genreId)
+          ? hymn.genreId
+          : typeof hymn.genreId === 'string' && hymn.genreId
+          ? [hymn.genreId]
+          : [];
+        const genreNames = genreIdList.map(id => genresMap.get(id)?.name).filter(Boolean) as string[];
 
         results.push({
           hymnId: hymn.id,

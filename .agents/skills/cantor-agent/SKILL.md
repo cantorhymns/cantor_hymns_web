@@ -56,6 +56,7 @@ python3 .agents/skills/cantor-agent/scripts/enhance_audio.py \
   3. **Pre-roll Rule**: Always leave **`0.5s`** of natural quiet lead-in before the initial vocal onset (e.g. if vocal onset is at `4.46s`, trim start is `3.96s`) with a smooth micro-fade (`afade=t=in:ss=0:d=0.15`).
   4. **Outro Boundary Rule**: Cut cleanly in the breath gap immediately after the final verse/cadence before any subsequent hymn/doxology begins.
   5. Run `trim_audio.py trim` to export the clean track with smooth micro-fades.
+  6. **MANDATORY CBR MP3 ENCODING RULE (NO VBR / NO `-c copy`)**: Every MP3 uploaded to Firebase Storage MUST be encoded as **Constant Bitrate (CBR) `-codec:a libmp3lame -b:a 192k -ar 44100`** (which `trim_audio.py trim` does automatically). **NEVER** trim or upload raw VBR MP3s or use `ffmpeg -c copy` on MP3s—VBR Xing 8-bit seek tables cause HTML5 `<audio>` seeking to drift by `0.2s` to `15s+` relative to PCM waveform markers.
 
 ```bash
 python3 .agents/skills/cantor-agent/scripts/trim_audio.py analyze \
@@ -132,6 +133,7 @@ When aligning a target cantor (e.g., Cantor Ibrahim Ayad) against an existing re
 3. **Independent Verification**:
    - Cross-check with a second feature/direction pass (`scripts/variant_dtw_check.py`: 40-band log-mel + delta, forward & reverse DTW) and structural/repeat checks (`scripts/independent_checks.py`, `scripts/moaqab_repeat_check.py`) before finalizing and publishing.
   - **Inline Storage First**: Markers (`markers: number[]`) and Lyrics Mappings (`lyricsMapping: number[]`) are stored directly on the recording document in Cloud Firestore and embedded inline in `catalog.json`.
+  - **`.txt` files are transient local staging inputs ONLY, never a stored reference**: `staging/markers/**/*_markers.txt` and `*_lyrics_markers.txt` exist only long enough for `publish-hymn.ts` / `update-markers.ts` to parse them into the inline `markers` / `lyricsMapping` arrays. Do NOT upload them to Firebase Storage, do NOT write a `markersUrl` / `lyricsMappingUrl` field on a recording doc, and do NOT add a fetch-from-Storage fallback for new code paths. The same rule applies to genre `content`: it is an inline string on the genre doc; do not write or read a `contentUrl` / `genres/content/*_content.txt` mirror in Storage.
   - **`lyrics_markers.txt` Format**: A newline-separated list of integers (`0\n1\n2...`). Each line $i$ maps Verse $i$ (1-based) to its section index (`0` for track start, `1` for Marker 1, `2` for Marker 2, etc.).
   - **Dynamic Learn Mode**: The green indicator dot, playback controls, and section looping activate automatically based on the presence of markers (`markers.length > 0`).
   - **User Marker Feedback Terminology**:
@@ -260,7 +262,7 @@ npm run catalog:push
    - NEVER write only to local JSON files (`src/data/hymns.json`) or upload a manual `catalog.json` to Storage!
    - The Admin Portal (`/admin/hymns`, `/admin/markers`, `/admin/seasons`) and the "Publish to CDN" button compile **directly from Cloud Firestore**. If an entity is not in Firestore, it does not exist in the database, and the next CDN publish will overwrite it!
    - Every script must follow:
-     - `hymns/{hymnId}`: Must be written to Firestore with `id`, `name`, `genreId`, `subGenreId`, `lyrics` (`coptic`, `english`, `arabic`), `lyricsCopticUrl`, etc.
+     - `hymns/{hymnId}`: Must be written to Firestore with `id`, `name`, `genreId` (**CRITICAL: `genreId` MUST ALWAYS be a `string[]` array, e.g. `['kiahk']`, NEVER a plain string `'kiahk'`, or the web app will crash with `(t.genreId || []).map is not a function`!**), `subGenreId` (object `Record<string, string>`, e.g. `{ kiahk: 'Liturgy' }`), `lyrics` (`coptic`, `english`, `arabic`), etc.
      - `genres/{genreId}`: Must be written to Firestore with updated `content` string containing `subGenre:<Name>` and the new hymn IDs.
      - `cantors/{cantorId}`: Must be written to Firestore with `cantorCloudActive: true`.
      - `recordings/{recordingId}`: Must be written to Firestore with `markers`, `lyricsMapping`, etc.

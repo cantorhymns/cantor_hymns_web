@@ -1,13 +1,17 @@
 [
   {
     "id": "cantor-bola_alleluia-al-asr",
-    "cantorId": "cantor-bola",
-    "active": true,
-    "mode": "learn",
+    "audioLength": 647.079175,
+    "hymnId": "alleluia-al-asr",
+    "markersCount": 32,
     "updatedAt": {
-      "seconds": 1793561316,
-      "nanoseconds": 273000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
+    "cantorId": "cantor-bola",
+    "mode": "learn",
+    "audioUrl": "tracks/cantor-bola/cantor-bola_alleluia-al-asr.mp3",
+    "lyricsMapping": [],
     "markers": [
       28.526077,
       42.494331,
@@ -42,16 +46,22 @@
       606.105148,
       625.470228
     ],
-    "markersUrl": "markers/cantor-bola/cantor-bola_alleluia-al-asr_markers.txt",
-    "lyricsMapping": [],
-    "hymnId": "alleluia-al-asr",
-    "audioUrl": "tracks/cantor-bola/cantor-bola_alleluia-al-asr.mp3",
-    "markersCount": 32,
-    "lyricsMappingUrl": "",
-    "audioLength": 647.079175
+    "active": true
   },
   {
     "id": "cantor-bola_entho-te-ti-shouri",
+    "audioUrl": "tracks/cantor-bola/cantor-bola_entho-te-ti-shouri.mp3",
+    "audioLength": 278.386925,
+    "lyricsMapping": [],
+    "hymnId": "entho-te-ti-shouri",
+    "mode": "learn",
+    "markersCount": 19,
+    "active": true,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "cantorId": "cantor-bola",
     "markers": [
       9.325755,
       25,
@@ -72,29 +82,21 @@
       201.661164,
       218.684163,
       237.5
-    ],
-    "audioUrl": "tracks/cantor-bola/cantor-bola_entho-te-ti-shouri.mp3",
-    "markersUrl": "markers/cantor-bola/cantor-bola_entho-te-ti-shouri_markers.txt",
-    "active": true,
-    "lyricsMappingUrl": "",
-    "mode": "learn",
-    "hymnId": "entho-te-ti-shouri",
-    "cantorId": "cantor-bola",
-    "audioLength": 278.386925,
-    "lyricsMapping": [],
-    "updatedAt": {
-      "seconds": 1793561323,
-      "nanoseconds": 938000000
-    },
-    "markersCount": 19
+    ]
   },
   {
     "id": "cantor-bola_kyrie-eleison-lent",
     "hymnId": "kyrie-eleison-lent",
-    "markersUrl": "markers/cantor-bola/cantor-bola_kyrie-eleison-lent_markers.txt",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "cantorId": "cantor-bola",
     "markersCount": 21,
+    "audioUrl": "tracks/cantor-bola/cantor-bola_kyrie-eleison-lent.mp3",
     "mode": "learn",
+    "lyricsMapping": [],
+    "audioLength": 361.978775,
     "markers": [
       17.324263,
       29.977324,
@@ -118,18 +120,28 @@
       313.736961,
       336.285714
     ],
-    "audioUrl": "tracks/cantor-bola/cantor-bola_kyrie-eleison-lent.mp3",
-    "active": true,
-    "lyricsMapping": [],
-    "lyricsMappingUrl": "",
-    "updatedAt": {
-      "seconds": 1793561342,
-      "nanoseconds": 737000000
-    },
-    "audioLength": 361.978775
+    "active": true
   },
   {
     "id": "cantor-bola_meghalo",
+    "audioLength": 1149.28325,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "active": true,
+    "audioUrl": "tracks/cantor-bola/cantor-bola_meghalo.mp3",
+    "lyricsMapping": [
+      0,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50
+    ],
+    "hymnId": "meghalo",
+    "markersCount": 0,
     "markers": [
       11.6,
       29.156,
@@ -183,39 +195,11 @@
       1082.676,
       1114.573
     ],
-    "hymnId": "meghalo",
-    "markersUrl": "markers/cantor-bola/cantor-bola_meghalo_markers.txt",
-    "audioUrl": "tracks/cantor-bola/cantor-bola_meghalo.mp3",
-    "markersCount": 0,
-    "mode": "listen",
-    "active": true,
-    "lyricsMapping": [
-      0,
-      40,
-      42,
-      44,
-      46,
-      48,
-      50
-    ],
-    "lyricsMappingUrl": "",
     "cantorId": "cantor-bola",
-    "updatedAt": {
-      "seconds": 1794016468,
-      "nanoseconds": 711000000
-    },
-    "audioLength": 1149.28325
+    "mode": "listen"
   },
   {
     "id": "cantor-bola_mournful-tai-shouri",
-    "lyricsMapping": [],
-    "mode": "learn",
-    "hymnId": "mournful-tai-shouri",
-    "lyricsMappingUrl": "",
-    "markersUrl": "markers/cantor-bola/cantor-bola_mournful-tai-shouri_markers.txt",
-    "cantorId": "cantor-bola",
-    "markersCount": 32,
-    "active": true,
     "markers": [
       19,
       37.995524,
@@ -250,25 +234,22 @@
       507.717959,
       520.416372
     ],
+    "lyricsMapping": [],
+    "active": true,
+    "markersCount": 32,
+    "cantorId": "cantor-bola",
     "updatedAt": {
-      "seconds": 1793561347,
-      "nanoseconds": 985000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
     "audioUrl": "tracks/cantor-bola/cantor-bola_mournful-tai-shouri.mp3",
+    "mode": "learn",
+    "hymnId": "mournful-tai-shouri",
     "audioLength": 701.49225
   },
   {
     "id": "cantor-bola_omonogenees",
-    "markersCount": 52,
-    "updatedAt": {
-      "seconds": 1793561350,
-      "nanoseconds": 460000000
-    },
-    "lyricsMapping": [],
     "cantorId": "cantor-bola",
-    "active": true,
-    "audioLength": 967.4971666666667,
-    "lyricsMappingUrl": "",
     "markers": [
       13.154195,
       24.172336,
@@ -324,17 +305,19 @@
       935.216067
     ],
     "hymnId": "omonogenees",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "audioUrl": "tracks/cantor-bola/cantor-bola_omonogenees.mp3",
-    "markersUrl": "markers/cantor-bola/cantor-bola_omonogenees_markers.txt",
+    "active": true,
+    "audioLength": 967.4971666666667,
+    "lyricsMapping": [],
+    "markersCount": 52,
     "mode": "learn"
   },
   {
     "id": "cantor-bola_psalm-150-lent-weekdays",
-    "markersCount": 32,
-    "updatedAt": {
-      "seconds": 1794286764,
-      "nanoseconds": 494000000
-    },
     "lyricsMapping": [
       0,
       10,
@@ -366,10 +349,17 @@
       -1,
       32
     ],
-    "cantorId": "cantor-bola",
-    "active": true,
+    "audioUrl": "tracks/cantor-bola/cantor-bola_psalm-150-lent-weekdays.mp3",
     "audioLength": 722.311825,
-    "lyricsMappingUrl": "",
+    "hymnId": "psalm-150-lent-weekdays",
+    "mode": "learn",
+    "markersCount": 32,
+    "active": true,
+    "cantorId": "cantor-bola",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "markers": [
       15.92517,
       28.637188,
@@ -403,20 +393,17 @@
       617.981859,
       651.920635,
       685.770975
-    ],
-    "audioUrl": "tracks/cantor-bola/cantor-bola_psalm-150-lent-weekdays.mp3",
-    "hymnId": "psalm-150-lent-weekdays",
-    "mode": "learn",
-    "markersUrl": "markers/cantor-bola/cantor-bola_psalm-150-lent-weekdays_markers.txt"
+    ]
   },
   {
     "id": "cantor-bola_share-ephnouti",
+    "cantorId": "cantor-bola",
+    "lyricsMapping": [],
     "updatedAt": {
-      "seconds": 1793561361,
-      "nanoseconds": 95000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "lyricsMappingUrl": "",
-    "active": true,
+    "markersCount": 16,
     "markers": [
       17.469388,
       25.54195,
@@ -436,12 +423,9 @@
       170.213152
     ],
     "mode": "learn",
-    "audioUrl": "tracks/cantor-bola/cantor-bola_share-ephnouti.mp3",
-    "markersUrl": "markers/cantor-bola/cantor-bola_share-ephnouti_markers.txt",
-    "lyricsMapping": [],
     "hymnId": "share-ephnouti",
-    "markersCount": 16,
-    "cantorId": "cantor-bola",
+    "active": true,
+    "audioUrl": "tracks/cantor-bola/cantor-bola_share-ephnouti.mp3",
     "audioLength": 210.546925
   },
   {
@@ -456,25 +440,31 @@
       89.640985,
       96.625112
     ],
-    "markersUrl": "markers/cantor-bola/cantor-bola_somatos_markers.txt",
-    "mode": "learn",
+    "active": true,
+    "markersCount": 8,
+    "audioUrl": "tracks/cantor-bola/cantor-bola_somatos.mp3",
     "cantorId": "cantor-bola",
     "hymnId": "somatos",
-    "markersCount": 8,
-    "audioLength": 121.417125,
     "lyricsMapping": [],
     "updatedAt": {
-      "seconds": 1793561362,
-      "nanoseconds": 165000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "active": true,
-    "audioUrl": "tracks/cantor-bola/cantor-bola_somatos.mp3",
-    "lyricsMappingUrl": ""
+    "audioLength": 121.417125,
+    "mode": "learn"
   },
   {
     "id": "cantor-gad_genethlion",
+    "audioUrl": "tracks/cantor-gad/cantor-gad_genethlion.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "hymnId": "genethlion",
     "markersCount": 41,
-    "markersUrl": "markers/cantor-gad/cantor-gad_genethlion_markers.txt",
+    "audioLength": 705.854675,
+    "lyricsMapping": [],
+    "active": true,
     "markers": [
       15.698413,
       31.882086,
@@ -518,26 +508,12 @@
       672.827833,
       692.873184
     ],
-    "audioUrl": "tracks/cantor-gad/cantor-gad_genethlion.mp3",
-    "lyricsMapping": [],
-    "active": true,
-    "updatedAt": {
-      "seconds": 1793561330,
-      "nanoseconds": 576000000
-    },
-    "audioLength": 705.854675,
-    "lyricsMappingUrl": "",
-    "mode": "learn",
-    "hymnId": "genethlion",
-    "cantorId": "cantor-gad"
+    "cantorId": "cantor-gad",
+    "mode": "learn"
   },
   {
     "id": "cantor-gad_tarh",
-    "lyricsMappingUrl": "",
-    "audioLength": 1350.948583333334,
-    "active": true,
-    "audioUrl": "tracks/cantor-gad/cantor-gad_tarh.mp3",
-    "mode": "learn",
+    "cantorId": "cantor-gad",
     "markers": [
       16.22,
       22.69,
@@ -635,35 +611,21 @@
       1311.62,
       1324.06
     ],
-    "markersCount": 95,
-    "updatedAt": {
-      "seconds": 1794201134,
-      "nanoseconds": 416000000
-    },
-    "cantorId": "cantor-gad",
-    "lyricsMapping": [],
     "hymnId": "tarh",
-    "markersUrl": "markers/cantor-gad/cantor-gad_tarh_markers.txt"
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioUrl": "tracks/cantor-gad/cantor-gad_tarh.mp3",
+    "active": true,
+    "audioLength": 1350.948583333334,
+    "lyricsMapping": [],
+    "mode": "learn",
+    "markersCount": 95
   },
   {
     "id": "cantor-gad_tenen",
-    "markersCount": 113,
-    "audioLength": 1252.3,
-    "lyricsMappingUrl": null,
-    "hymnId": "tenen",
-    "updatedAt": {
-      "seconds": 1794116448,
-      "nanoseconds": 24000000
-    },
-    "lyricsMapping": [
-      0,
-      39,
-      74
-    ],
     "audioUrl": "tracks/cantor-gad/cantor-gad_tenen.mp3",
-    "mode": "learn",
-    "active": true,
-    "markersUrl": null,
     "markers": [
       39.89,
       53.596,
@@ -743,21 +705,31 @@
       1205.985,
       1233.79
     ],
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "mode": "learn",
+    "audioLength": 1252.3,
+    "lyricsMapping": [
+      0,
+      39,
+      74
+    ],
+    "active": true,
+    "hymnId": "tenen",
+    "markersCount": 113,
     "cantorId": "cantor-gad"
   },
   {
     "id": "cantor-ibrahim-aspasmos-watos-lent-1",
-    "mode": "learn",
-    "markersCount": 22,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_aspasmos-watos-lent-1_markers.txt",
-    "active": true,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aspasmos-watos-lent-1.mp3",
-    "updatedAt": {
-      "seconds": 1793561320,
-      "nanoseconds": 563000000
-    },
+    "cantorId": "cantor-ibrahim",
     "lyricsMapping": [],
-    "audioLength": 532.7934583333333,
+    "markersCount": 22,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "markers": [
       20.31746,
       40.181406,
@@ -782,14 +754,30 @@
       439.863946,
       461.995465
     ],
-    "lyricsMappingUrl": "",
+    "mode": "learn",
+    "hymnId": "aspasmos-watos-lent-1",
+    "active": true,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aspasmos-watos-lent-1.mp3",
+    "audioLength": 532.7934583333333
+  },
+  {
+    "id": "cantor-ibrahim_annual-aspasmos-adam",
+    "hymnId": "annual-aspasmos-adam",
+    "updatedAt": {
+      "seconds": 1796075179,
+      "nanoseconds": 906000000
+    },
+    "mode": "listen",
     "cantorId": "cantor-ibrahim",
-    "hymnId": "aspasmos-watos-lent-1"
+    "audioLength": 599.75,
+    "lyricsMapping": [],
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_annual-aspasmos-adam.mp3",
+    "active": true,
+    "markers": []
   },
   {
     "id": "cantor-ibrahim_anok-pe-pi-kouji",
-    "lyricsMappingUrl": "",
-    "audioLength": 916.349375,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_anok-pe-pi-kouji.mp3",
     "markers": [
       22.811791,
       43.174603,
@@ -855,21 +843,30 @@
       890.710116,
       915.653427
     ],
+    "audioLength": 916.349375,
+    "markersCount": 63,
+    "active": true,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "hymnId": "anok-pe-pi-kouji",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_anok-pe-pi-kouji_markers.txt",
     "lyricsMapping": [],
     "cantorId": "cantor-ibrahim",
-    "markersCount": 63,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_anok-pe-pi-kouji.mp3",
-    "updatedAt": {
-      "seconds": 1793561317,
-      "nanoseconds": 591000000
-    },
-    "mode": "learn",
-    "active": true
+    "mode": "learn"
   },
   {
     "id": "cantor-ibrahim_aretenthonti-kiahk",
+    "active": true,
+    "audioLength": 822.816,
+    "markersCount": 78,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aretenthonti-kiahk.mp3",
+    "mode": "learn",
+    "lyricsMapping": [],
     "markers": [
       13.465352,
       25.120681,
@@ -950,29 +947,12 @@
       797.934601,
       813.501996
     ],
-    "mode": "learn",
-    "updatedAt": {
-      "seconds": 1793561318,
-      "nanoseconds": 642000000
-    },
-    "active": true,
     "cantorId": "cantor-ibrahim",
-    "lyricsMappingUrl": "",
-    "lyricsMapping": [],
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aretenthonti-kiahk.mp3",
-    "hymnId": "aretenthonti-kiahk",
-    "markersCount": 78,
-    "audioLength": 822.816,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_aretenthonti-kiahk_markers.txt"
+    "hymnId": "aretenthonti-kiahk"
   },
   {
     "id": "cantor-ibrahim_aretenthonti-lent",
     "cantorId": "cantor-ibrahim",
-    "updatedAt": {
-      "seconds": 1793561319,
-      "nanoseconds": 273000000
-    },
-    "markersCount": 78,
     "hymnId": "aretenthonti-lent",
     "markers": [
       13.465352,
@@ -1054,20 +1034,123 @@
       797.934601,
       813.501996
     ],
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioLength": 823.04,
+    "markersCount": 78,
+    "mode": "learn",
     "lyricsMapping": [],
     "active": true,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aretenthonti-lent.mp3"
+  },
+  {
+    "id": "cantor-ibrahim_aspasmos-adam-kiahk-1",
+    "lyricsMapping": [
+      0,
+      4
+    ],
+    "hymnId": "aspasmos-adam-kiahk-1",
+    "cantorId": "cantor-ibrahim",
     "mode": "learn",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aretenthonti-lent.mp3",
-    "audioLength": 823.04,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_aretenthonti-lent_markers.txt",
-    "lyricsMappingUrl": ""
+    "updatedAt": {
+      "seconds": 1796077512,
+      "nanoseconds": 944000000
+    },
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aspasmos-adam-kiahk-1.mp3",
+    "cantorCloudActive": true,
+    "audioLength": 152,
+    "markers": [
+      20.533,
+      48.391,
+      61.983,
+      76.579,
+      95.862,
+      119.462,
+      137.13
+    ],
+    "active": true
+  },
+  {
+    "id": "cantor-ibrahim_aspasmos-adam-kiahk-2",
+    "active": true,
+    "lyricsMapping": [],
+    "cantorId": "cantor-ibrahim",
+    "mode": "listen",
+    "markers": [],
+    "updatedAt": {
+      "seconds": 1796074037,
+      "nanoseconds": 511000000
+    },
+    "audioLength": 152.7,
+    "cantorCloudActive": true,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aspasmos-adam-kiahk-2.mp3",
+    "hymnId": "aspasmos-adam-kiahk-2"
+  },
+  {
+    "id": "cantor-ibrahim_aspasmos-adam-kiahk-4",
+    "cantorId": "cantor-ibrahim",
+    "markers": [],
+    "hymnId": "aspasmos-adam-kiahk-4",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aspasmos-adam-kiahk-4.mp3",
+    "updatedAt": {
+      "seconds": 1796074037,
+      "nanoseconds": 972000000
+    },
+    "lyricsMapping": [],
+    "active": true,
+    "mode": "listen",
+    "audioLength": 157.3,
+    "cantorCloudActive": true
+  },
+  {
+    "id": "cantor-ibrahim_aspasmos-vatos-kiahk-1",
+    "cantorId": "cantor-ibrahim",
+    "lyricsMapping": [],
+    "hymnId": "aspasmos-vatos-kiahk-1",
+    "mode": "listen",
+    "updatedAt": {
+      "seconds": 1796074037,
+      "nanoseconds": 339000000
+    },
+    "audioLength": 391.1,
+    "active": true,
+    "markers": [],
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aspasmos-vatos-kiahk-1.mp3"
+  },
+  {
+    "id": "cantor-ibrahim_aspasmos-vatos-kiahk-2",
+    "mode": "listen",
+    "cantorId": "cantor-ibrahim",
+    "lyricsMapping": [],
+    "active": true,
+    "audioLength": 307.6,
+    "hymnId": "aspasmos-vatos-kiahk-2",
+    "markers": [],
+    "updatedAt": {
+      "seconds": 1796074037,
+      "nanoseconds": 657000000
+    },
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aspasmos-vatos-kiahk-2.mp3"
+  },
+  {
+    "id": "cantor-ibrahim_aspasmos-vatos-kiahk-3",
+    "active": true,
+    "mode": "listen",
+    "updatedAt": {
+      "seconds": 1796074037,
+      "nanoseconds": 814000000
+    },
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_aspasmos-vatos-kiahk-3.mp3",
+    "audioLength": 174.25,
+    "markers": [],
+    "cantorId": "cantor-ibrahim",
+    "lyricsMapping": [],
+    "hymnId": "aspasmos-vatos-kiahk-3"
   },
   {
     "id": "cantor-ibrahim_avechnon",
-    "lyricsMappingUrl": "",
-    "cantorId": "cantor-ibrahim",
-    "audioLength": 1186.1159,
-    "lyricsMapping": [],
     "markers": [
       18.957626,
       117.573507,
@@ -1078,16 +1161,18 @@
       235.691288,
       459.437988
     ],
-    "hymnId": "avechnon",
-    "updatedAt": {
-      "seconds": 1793561321,
-      "nanoseconds": 621000000
-    },
-    "mode": "learn",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_avechnon.mp3",
+    "audioLength": 1186.1159,
+    "active": true,
     "markersCount": 8,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_avechnon_markers.txt",
-    "active": true
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_avechnon.mp3",
+    "cantorId": "cantor-ibrahim",
+    "lyricsMapping": [],
+    "hymnId": "avechnon",
+    "mode": "learn"
   },
   {
     "id": "cantor-ibrahim_ef-emepsha-ghar-kiahk-weekends",
@@ -1099,45 +1184,42 @@
       247.35,
       273.2,
       299.15,
-      322.9,
-      348.7,
+      325.111,
+      351.265,
       377.5,
       402.6,
       428.3,
       453.45,
-      476.4,
-      500.2,
-      524.5,
-      549.4,
-      575.05,
-      599.1,
-      626.85,
-      650.55,
-      675.7,
+      479.107,
+      504.353,
+      529.492,
+      554.069,
+      578.509,
+      603.662,
+      628.998,
+      654.42,
+      679.391,
       704.2,
       729.25,
-      756.15,
-      781.25,
-      806.45,
-      831.35,
-      853.57,
-      880.9,
-      910.05,
-      944.05,
-      965.17,
-      983.02,
+      753.251,
+      778.572,
+      803.245,
+      828.331,
+      853.135,
+      878.484,
+      904.15,
+      930.692,
+      956.901,
+      982.604,
       1008.95
     ],
-    "mode": "learn",
     "audioLength": 1037,
-    "cantorId": "cantor-ibrahim",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_ef-emepsha-ghar-kiahk-weekends_markers.txt",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_ef-emepsha-ghar-kiahk-weekends_lyrics_markers.txt",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ef-emepsha-ghar-kiahk-weekends.mp3",
     "updatedAt": {
-      "seconds": 1794286383,
-      "nanoseconds": 737000000
+      "seconds": 1794789130,
+      "nanoseconds": 972000000
     },
-    "hymnId": "ef-emepsha-ghar-kiahk-weekends",
+    "cantorId": "cantor-ibrahim",
     "lyricsMapping": [
       0,
       1,
@@ -1176,19 +1258,20 @@
       34,
       35
     ],
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ef-emepsha-ghar-kiahk-weekends.mp3"
+    "hymnId": "ef-emepsha-ghar-kiahk-weekends",
+    "mode": "learn"
   },
   {
     "id": "cantor-ibrahim_ere-pi-esmou",
-    "hymnId": "ere-pi-esmou",
-    "lyricsMapping": [],
-    "lyricsMappingUrl": "",
     "cantorId": "cantor-ibrahim",
-    "audioLength": 252.0032653061225,
     "updatedAt": {
-      "seconds": 1793561325,
-      "nanoseconds": 970000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
+    "active": true,
+    "audioLength": 252.0032653061225,
+    "lyricsMapping": [],
+    "markersCount": 13,
     "markers": [
       17.513832,
       28.797052,
@@ -1204,26 +1287,12 @@
       204.263039,
       219.229025
     ],
-    "markersCount": 13,
+    "mode": "learn",
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ere-pi-esmou.mp3",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_ere-pi-esmou_markers.txt",
-    "active": true,
-    "mode": "learn"
+    "hymnId": "ere-pi-esmou"
   },
   {
     "id": "cantor-ibrahim_ethvetee-general-funeral",
-    "lyricsMapping": [],
-    "audioLength": 613.30285,
-    "cantorId": "cantor-ibrahim",
-    "hymnId": "ethvetee-general-funeral",
-    "updatedAt": {
-      "seconds": 1793561327,
-      "nanoseconds": 18000000
-    },
-    "lyricsMappingUrl": "",
-    "markersCount": 47,
-    "mode": "learn",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ethvetee-general-funeral.mp3",
     "markers": [
       21.268745,
       34.478327,
@@ -1273,16 +1342,22 @@
       573.056104,
       587.320402
     ],
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_ethvetee-general-funeral_markers.txt",
-    "active": true
+    "active": true,
+    "markersCount": 47,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ethvetee-general-funeral.mp3",
+    "cantorId": "cantor-ibrahim",
+    "hymnId": "ethvetee-general-funeral",
+    "lyricsMapping": [],
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioLength": 613.30285,
+    "mode": "learn"
   },
   {
     "id": "cantor-ibrahim_ethvetee-good-friday",
-    "lyricsMappingUrl": "",
-    "markersCount": 38,
-    "cantorId": "cantor-ibrahim",
-    "active": true,
-    "mode": "learn",
+    "lyricsMapping": [],
     "markers": [
       21.268745,
       34.478327,
@@ -1323,21 +1398,26 @@
       526.436282,
       535.969666
     ],
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_ethvetee-good-friday_markers.txt",
-    "updatedAt": {
-      "seconds": 1793561328,
-      "nanoseconds": 429000000
-    },
-    "lyricsMapping": [],
-    "hymnId": "ethvetee-good-friday",
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ethvetee-good-friday.mp3",
-    "audioLength": 561.606525
+    "audioLength": 561.606525,
+    "active": true,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "hymnId": "ethvetee-good-friday",
+    "markersCount": 38,
+    "mode": "learn",
+    "cantorId": "cantor-ibrahim"
   },
   {
     "id": "cantor-ibrahim_gholghotha",
-    "markersCount": 38,
     "active": true,
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_gholghotha.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "markers": [
       17.024943,
       33.818594,
@@ -1378,30 +1458,61 @@
       673.886921,
       690.32683
     ],
-    "lyricsMapping": [],
-    "cantorId": "cantor-ibrahim",
     "audioLength": 716.9305833333333,
-    "lyricsMappingUrl": "",
+    "markersCount": 38,
     "hymnId": "gholghotha",
+    "cantorId": "cantor-ibrahim",
     "mode": "learn",
+    "lyricsMapping": []
+  },
+  {
+    "id": "cantor-ibrahim_intro-doxologies-kiahk",
+    "cantorId": "cantor-ibrahim",
     "updatedAt": {
-      "seconds": 1793561331,
-      "nanoseconds": 735000000
+      "seconds": 1796077683,
+      "nanoseconds": 395000000
     },
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_gholghotha_markers.txt"
+    "active": true,
+    "audioLength": 203.4,
+    "cantorCloudActive": true,
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      13,
+      14
+    ],
+    "markers": [
+      5.551,
+      15.69,
+      24.818,
+      32.663,
+      42.123,
+      57.099,
+      71.332,
+      87.827,
+      103.568,
+      116.235,
+      133.095,
+      146.845,
+      154.048,
+      179.701
+    ],
+    "mode": "learn",
+    "hymnId": "intro-doxologies-kiahk",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_intro-doxologies-kiahk.mp3"
   },
   {
     "id": "cantor-ibrahim_je-efesmaroout-kiahk-weekends",
-    "lyricsMapping": [],
-    "cantorId": "cantor-ibrahim",
-    "mode": "learn",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_je-efesmaroout-kiahk-weekends.mp3",
     "updatedAt": {
       "seconds": 1794200938,
       "nanoseconds": 796000000
     },
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_je-efesmaroout-kiahk-weekends.mp3",
-    "audioLength": 141.9,
-    "hymnId": "je-efesmaroout-kiahk-weekends",
     "markers": [
       19.812,
       35.634,
@@ -1410,21 +1521,25 @@
       91.48,
       106.16,
       125.213
-    ]
+    ],
+    "audioLength": 141.9,
+    "hymnId": "je-efesmaroout-kiahk-weekends",
+    "mode": "learn",
+    "cantorId": "cantor-ibrahim",
+    "lyricsMapping": []
   },
   {
     "id": "cantor-ibrahim_je-efesmaroout-lent-weekdays",
-    "lyricsMapping": [],
-    "hymnId": "je-efesmaroout-lent-weekdays",
-    "cantorId": "cantor-ibrahim",
-    "updatedAt": {
-      "seconds": 1793561341,
-      "nanoseconds": 440000000
-    },
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_je-efesmaroout-lent-weekdays_markers.txt",
-    "mode": "learn",
+    "active": true,
     "markersCount": 8,
+    "audioLength": 185.573875,
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_je-efesmaroout-lent-weekdays.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "mode": "learn",
+    "lyricsMapping": [],
     "markers": [
       13.514739,
       35.283447,
@@ -1435,16 +1550,15 @@
       134.303855,
       163.646259
     ],
-    "active": true,
-    "lyricsMappingUrl": "",
-    "audioLength": 185.573875
+    "cantorId": "cantor-ibrahim",
+    "hymnId": "je-efesmaroout-lent-weekdays"
   },
   {
     "id": "cantor-ibrahim_kata-ni-khoros",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_kata-ni-khoros_markers.txt",
-    "mode": "learn",
     "hymnId": "kata-ni-khoros",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_kata-ni-khoros.mp3",
+    "lyricsMapping": [],
+    "markersCount": 42,
+    "cantorId": "cantor-ibrahim",
     "markers": [
       19.727891,
       33.786848,
@@ -1489,31 +1603,21 @@
       706.900227,
       724.496599
     ],
-    "lyricsMapping": [],
-    "markersCount": 42,
+    "mode": "learn",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_kata-ni-khoros.mp3",
+    "audioLength": 746.1094,
     "updatedAt": {
-      "seconds": 1793561333,
-      "nanoseconds": 647000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "cantorId": "cantor-ibrahim",
-    "lyricsMappingUrl": "",
-    "active": true,
-    "audioLength": 746.1094
+    "active": true
   },
   {
     "id": "cantor-ibrahim_kata-ni-khoros-distribution",
     "lyricsMapping": [],
-    "cantorId": "cantor-ibrahim",
     "hymnId": "kata-ni-khoros-distribution",
-    "updatedAt": {
-      "seconds": 1793561334,
-      "nanoseconds": 881000000
-    },
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_kata-ni-khoros-distribution_markers.txt",
-    "mode": "learn",
     "markersCount": 29,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_kata-ni-khoros-distribution.mp3",
-    "active": true,
+    "cantorId": "cantor-ibrahim",
     "markers": [
       21.088435,
       42.76644,
@@ -1545,24 +1649,24 @@
       503.389975,
       517.352666
     ],
-    "lyricsMappingUrl": "",
-    "audioLength": 532.8718333333334
+    "mode": "learn",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_kata-ni-khoros-distribution.mp3",
+    "audioLength": 532.8718333333334,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "active": true
   },
   {
     "id": "cantor-ibrahim_ke-eperto",
-    "cantorId": "cantor-ibrahim",
-    "active": true,
-    "markersCount": 42,
-    "updatedAt": {
-      "seconds": 1793561335,
-      "nanoseconds": 931000000
-    },
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_ke-eperto_markers.txt",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_ke-eperto_lyrics_markers.txt",
-    "mode": "learn",
-    "hymnId": "ke-eperto",
     "audioLength": 637.62285,
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ke-eperto.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "hymnId": "ke-eperto",
     "markers": [
       13.151927,
       25.442177,
@@ -1607,6 +1711,10 @@
       596.839118,
       617.016947
     ],
+    "mode": "learn",
+    "markersCount": 42,
+    "active": true,
+    "cantorId": "cantor-ibrahim",
     "lyricsMapping": [
       0,
       13,
@@ -1616,20 +1724,7 @@
   },
   {
     "id": "cantor-ibrahim_khristos-anesti-major",
-    "markersCount": 17,
-    "audioLength": 289.5412083333333,
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_khristos-anesti-major.mp3",
-    "lyricsMapping": [],
-    "active": true,
-    "lyricsMappingUrl": "",
-    "cantorId": "cantor-ibrahim",
-    "updatedAt": {
-      "seconds": 1793561336,
-      "nanoseconds": 976000000
-    },
-    "hymnId": "khristos-anesti-major",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_khristos-anesti-major_markers.txt",
-    "mode": "learn",
     "markers": [
       19.319728,
       37.006803,
@@ -1648,16 +1743,32 @@
       244.536622,
       263.810998,
       277.325737
-    ]
+    ],
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "hymnId": "khristos-anesti-major",
+    "active": true,
+    "markersCount": 17,
+    "audioLength": 289.5412083333333,
+    "cantorId": "cantor-ibrahim",
+    "mode": "learn",
+    "lyricsMapping": []
   },
   {
     "id": "cantor-ibrahim_khristos-anesti-minor",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_khristos-anesti-minor.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "hymnId": "khristos-anesti-minor",
-    "lyricsMappingUrl": "",
+    "markersCount": 5,
     "mode": "learn",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_khristos-anesti-minor_markers.txt",
-    "lyricsMapping": [],
+    "cantorId": "cantor-ibrahim",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_khristos-anesti-minor.mp3",
+    "audioLength": 116.9240833333333,
+    "active": true,
     "markers": [
       16.643991,
       35.555556,
@@ -1665,30 +1776,12 @@
       85.759637,
       108.2858
     ],
-    "active": true,
-    "cantorId": "cantor-ibrahim",
-    "audioLength": 116.9240833333333,
-    "updatedAt": {
-      "seconds": 1793561337,
-      "nanoseconds": 759000000
-    },
-    "markersCount": 5
+    "lyricsMapping": []
   },
   {
     "id": "cantor-ibrahim_meghalo",
     "cantorId": "cantor-ibrahim",
-    "active": true,
-    "markersCount": 41,
-    "updatedAt": {
-      "seconds": 1793561345,
-      "nanoseconds": 900000000
-    },
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_meghalo_markers.txt",
-    "lyricsMappingUrl": "",
-    "mode": "learn",
     "hymnId": "meghalo",
-    "audioLength": 1028.49305,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_meghalo.mp3",
     "markers": [
       11.519274,
       28.208617,
@@ -1732,29 +1825,21 @@
       909.954475,
       968.169895
     ],
-    "lyricsMapping": []
+    "audioLength": 1028.49305,
+    "mode": "learn",
+    "markersCount": 41,
+    "lyricsMapping": [],
+    "active": true,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_meghalo.mp3"
   },
   {
     "id": "cantor-ibrahim_moaqab-1",
-    "markers": [
-      19.26,
-      39.22,
-      58.67,
-      78.01,
-      97.07,
-      116.66,
-      136.47,
-      155.78
-    ],
-    "mode": "learn",
-    "updatedAt": {
-      "seconds": 1794591916,
-      "nanoseconds": 908000000
-    },
-    "cantorId": "cantor-ibrahim",
-    "hymnId": "moaqab-1",
-    "active": true,
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-1.mp3",
+    "mode": "learn",
     "lyricsMapping": [
       0,
       1,
@@ -1766,12 +1851,33 @@
       7,
       8
     ],
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-1_markers.txt",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-1_lyrics_markers.txt",
-    "audioLength": 178.92
+    "hymnId": "moaqab-1",
+    "cantorId": "cantor-ibrahim",
+    "active": true,
+    "audioLength": 178.92,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "markers": [
+      19.26,
+      39.22,
+      58.67,
+      78.01,
+      97.07,
+      116.66,
+      136.47,
+      155.78
+    ]
   },
   {
     "id": "cantor-ibrahim_moaqab-2",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "active": true,
+    "cantorId": "cantor-ibrahim",
     "lyricsMapping": [
       0,
       1,
@@ -1784,12 +1890,6 @@
       8,
       9
     ],
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-2_lyrics_markers.txt",
-    "mode": "learn",
-    "audioLength": 180.34,
-    "hymnId": "moaqab-2",
-    "active": true,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-2_markers.txt",
     "markers": [
       17.36,
       35.04,
@@ -1801,21 +1901,27 @@
       140.73,
       158.7
     ],
-    "updatedAt": {
-      "seconds": 1794591932,
-      "nanoseconds": 249000000
-    },
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-2.mp3",
-    "cantorId": "cantor-ibrahim"
+    "audioLength": 180.34,
+    "hymnId": "moaqab-2",
+    "mode": "learn",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-2.mp3"
   },
   {
     "id": "cantor-ibrahim_moaqab-3",
-    "audioLength": 138.33,
-    "mode": "learn",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-3_markers.txt",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-3_lyrics_markers.txt",
-    "hymnId": "moaqab-3",
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-3.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "markers": [
+      16.94,
+      34.18,
+      50.53,
+      67.4,
+      84.11,
+      101.2,
+      118.3
+    ],
     "lyricsMapping": [
       0,
       1,
@@ -1826,40 +1932,14 @@
       6,
       7
     ],
-    "markers": [
-      16.94,
-      34.18,
-      50.53,
-      67.4,
-      84.11,
-      101.2,
-      118.3
-    ],
-    "cantorId": "cantor-ibrahim",
+    "hymnId": "moaqab-3",
+    "mode": "learn",
     "active": true,
-    "updatedAt": {
-      "seconds": 1794591945,
-      "nanoseconds": 849000000
-    }
+    "cantorId": "cantor-ibrahim",
+    "audioLength": 138.33
   },
   {
     "id": "cantor-ibrahim_moaqab-4",
-    "mode": "learn",
-    "updatedAt": {
-      "seconds": 1794591956,
-      "nanoseconds": 452000000
-    },
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-    ],
     "markers": [
       16.34,
       32.49,
@@ -1870,120 +1950,8 @@
       112.07,
       128.18
     ],
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-4_lyrics_markers.txt",
-    "active": true,
-    "audioLength": 147.46,
     "cantorId": "cantor-ibrahim",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-4_markers.txt",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-4.mp3",
-    "hymnId": "moaqab-4"
-  },
-  {
-    "id": "cantor-ibrahim_moaqab-5",
-    "markers": [
-      16.32,
-      32.37,
-      47.75,
-      63.94,
-      80.2,
-      97.08,
-      114.35
-    ],
-    "mode": "learn",
-    "hymnId": "moaqab-5",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-5.mp3",
-    "audioLength": 136.14,
-    "updatedAt": {
-      "seconds": 1794591969,
-      "nanoseconds": 209000000
-    },
     "active": true,
-    "cantorId": "cantor-ibrahim",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-5_lyrics_markers.txt",
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-5_markers.txt"
-  },
-  {
-    "id": "cantor-ibrahim_moaqab-6",
-    "audioLength": 148.11,
-    "markers": [
-      19.04,
-      36.13,
-      54.76,
-      72.14,
-      89.85,
-      107.9,
-      127.15
-    ],
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-6_lyrics_markers.txt",
-    "hymnId": "moaqab-6",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-6.mp3",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-6_markers.txt",
-    "updatedAt": {
-      "seconds": 1794591978,
-      "nanoseconds": 895000000
-    },
-    "mode": "learn",
-    "active": true,
-    "cantorId": "cantor-ibrahim"
-  },
-  {
-    "id": "cantor-ibrahim_moaqab-7",
-    "updatedAt": {
-      "seconds": 1794591987,
-      "nanoseconds": 391000000
-    },
-    "active": true,
-    "mode": "learn",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-7_markers.txt",
-    "hymnId": "moaqab-7",
-    "cantorId": "cantor-ibrahim",
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
-    "markers": [
-      18.2,
-      35.54,
-      51.97,
-      68.38,
-      85.42,
-      102.2,
-      119.74
-    ],
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-7_lyrics_markers.txt",
-    "audioLength": 140.56,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-7.mp3"
-  },
-  {
-    "id": "cantor-ibrahim_moaqab-8",
-    "cantorId": "cantor-ibrahim",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-8.mp3",
     "lyricsMapping": [
       0,
       1,
@@ -1995,10 +1963,124 @@
       7,
       8
     ],
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-8_lyrics_markers.txt",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioLength": 147.46,
     "mode": "learn",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-4.mp3",
+    "hymnId": "moaqab-4"
+  },
+  {
+    "id": "cantor-ibrahim_moaqab-5",
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "markers": [
+      16.32,
+      32.37,
+      47.75,
+      63.94,
+      80.2,
+      97.08,
+      114.35
+    ],
+    "mode": "learn",
+    "audioLength": 136.14,
     "active": true,
-    "hymnId": "moaqab-8",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-5.mp3",
+    "hymnId": "moaqab-5",
+    "cantorId": "cantor-ibrahim",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
+  },
+  {
+    "id": "cantor-ibrahim_moaqab-6",
+    "audioLength": 148.11,
+    "hymnId": "moaqab-6",
+    "markers": [
+      19.04,
+      36.13,
+      54.76,
+      72.14,
+      89.85,
+      107.9,
+      127.15
+    ],
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-6.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "cantorId": "cantor-ibrahim",
+    "mode": "learn",
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "active": true
+  },
+  {
+    "id": "cantor-ibrahim_moaqab-7",
+    "markers": [
+      18.2,
+      35.54,
+      51.97,
+      68.38,
+      85.42,
+      102.2,
+      119.74
+    ],
+    "active": true,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-7.mp3",
+    "cantorId": "cantor-ibrahim",
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "hymnId": "moaqab-7",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "mode": "learn",
+    "audioLength": 140.56
+  },
+  {
+    "id": "cantor-ibrahim_moaqab-8",
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
     "markers": [
       17.71,
       35.29,
@@ -2009,33 +2091,24 @@
       122.58,
       142.68
     ],
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-8_markers.txt",
+    "active": true,
     "updatedAt": {
-      "seconds": 1794591996,
-      "nanoseconds": 640000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
+    "mode": "learn",
+    "cantorId": "cantor-ibrahim",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-8.mp3",
+    "hymnId": "moaqab-8",
     "audioLength": 164.28
   },
   {
     "id": "cantor-ibrahim_moaqab-9",
-    "markers": [
-      20.34,
-      41.35,
-      60.58,
-      80.78,
-      100.57,
-      120.72
-    ],
-    "hymnId": "moaqab-9",
-    "cantorId": "cantor-ibrahim",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-9_markers.txt",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-9.mp3",
-    "active": true,
     "mode": "learn",
-    "updatedAt": {
-      "seconds": 1794592006,
-      "nanoseconds": 652000000
-    },
+    "hymnId": "moaqab-9",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_moaqab-9.mp3",
+    "audioLength": 144.46,
+    "cantorId": "cantor-ibrahim",
     "lyricsMapping": [
       0,
       1,
@@ -2045,20 +2118,32 @@
       5,
       6
     ],
-    "audioLength": 144.46,
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_moaqab-9_lyrics_markers.txt"
+    "active": true,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "markers": [
+      20.34,
+      41.35,
+      60.58,
+      80.78,
+      100.57,
+      120.72
+    ]
   },
   {
     "id": "cantor-ibrahim_mournful-agios",
-    "lyricsMappingUrl": "",
+    "audioLength": 1308.5257,
     "lyricsMapping": [],
-    "updatedAt": {
-      "seconds": 1793561346,
-      "nanoseconds": 838000000
-    },
-    "active": true,
     "cantorId": "cantor-ibrahim",
+    "active": true,
     "mode": "learn",
+    "markersCount": 34,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "markers": [
       18.049887,
       30.702948,
@@ -2095,27 +2180,11 @@
       1199.401064,
       1250.181109
     ],
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_mournful-agios_markers.txt",
-    "markersCount": 34,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_mournful-agios.mp3",
-    "audioLength": 1308.5257,
-    "hymnId": "mournful-agios"
+    "hymnId": "mournful-agios",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_mournful-agios.mp3"
   },
   {
     "id": "cantor-ibrahim_mournful-ti-shouri",
-    "lyricsMappingUrl": "",
-    "mode": "learn",
-    "hymnId": "mournful-ti-shouri",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_mournful-ti-shouri_markers.txt",
-    "markersCount": 14,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_mournful-ti-shouri.mp3",
-    "active": true,
-    "audioLength": 293.9559,
-    "cantorId": "cantor-ibrahim",
-    "updatedAt": {
-      "seconds": 1793561349,
-      "nanoseconds": 355000000
-    },
     "lyricsMapping": [],
     "markers": [
       20.907029,
@@ -2132,19 +2201,32 @@
       255.620328,
       262.422643,
       282.082652
-    ]
+    ],
+    "mode": "learn",
+    "audioLength": 293.9559,
+    "active": true,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_mournful-ti-shouri.mp3",
+    "markersCount": 14,
+    "hymnId": "mournful-ti-shouri",
+    "cantorId": "cantor-ibrahim",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
   },
   {
     "id": "cantor-ibrahim_ou-nishti",
-    "lyricsMappingUrl": "",
-    "markersCount": 63,
+    "mode": "learn",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ou-nishti.mp3",
+    "lyricsMapping": [],
     "hymnId": "ou-nishti",
     "cantorId": "cantor-ibrahim",
+    "active": true,
+    "markersCount": 63,
     "updatedAt": {
-      "seconds": 1793561352,
-      "nanoseconds": 912000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "mode": "learn",
     "markers": [
       16.75,
       38.5,
@@ -2210,14 +2292,21 @@
       1258.478458,
       1279
     ],
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ou-nishti.mp3",
-    "active": true,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_ou-nishti_markers.txt",
-    "lyricsMapping": [],
     "audioLength": 1297.031833333333
   },
   {
     "id": "cantor-ibrahim_oukatee",
+    "mode": "learn",
+    "audioLength": 651.964075,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_oukatee.mp3",
+    "hymnId": "oukatee",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "cantorId": "cantor-ibrahim",
+    "active": true,
+    "markersCount": 36,
     "markers": [
       18.271826,
       27.160715,
@@ -2256,20 +2345,7 @@
       557.257023,
       611.331853
     ],
-    "hymnId": "oukatee",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_oukatee_markers.txt",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_oukatee.mp3",
-    "markersCount": 36,
-    "mode": "learn",
-    "active": true,
-    "lyricsMapping": [],
-    "lyricsMappingUrl": "",
-    "cantorId": "cantor-ibrahim",
-    "updatedAt": {
-      "seconds": 1793561353,
-      "nanoseconds": 865000000
-    },
-    "audioLength": 651.964075
+    "lyricsMapping": []
   },
   {
     "id": "cantor-ibrahim_panouti",
@@ -2328,10 +2404,10 @@
       871.312925,
       888.546485
     ],
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_panouti.mp3",
-    "mode": "learn",
     "active": true,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_panouti_markers.txt",
+    "markersCount": 53,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_panouti.mp3",
+    "cantorId": "cantor-ibrahim",
     "lyricsMapping": [
       0,
       3,
@@ -2347,27 +2423,20 @@
       50,
       53
     ],
-    "lyricsMappingUrl": "",
-    "updatedAt": {
-      "seconds": 1794288116,
-      "nanoseconds": 460000000
-    },
-    "audioLength": 912.248125,
     "hymnId": "panouti",
-    "cantorId": "cantor-ibrahim",
-    "markersCount": 53
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "mode": "learn",
+    "audioLength": 912.248125
   },
   {
     "id": "cantor-ibrahim_pek-ethronos",
-    "lyricsMappingUrl": "",
-    "lyricsMapping": [],
-    "updatedAt": {
-      "seconds": 1793561355,
-      "nanoseconds": 856000000
-    },
-    "active": true,
-    "cantorId": "cantor-ibrahim",
+    "audioLength": 1210.331425,
     "mode": "learn",
+    "cantorId": "cantor-ibrahim",
+    "lyricsMapping": [],
     "markers": [
       21.482375,
       35.123351,
@@ -2525,16 +2594,27 @@
       1196.681825,
       1201.534433
     ],
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_pek-ethronos_markers.txt",
+    "hymnId": "pek-ethronos",
     "markersCount": 155,
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_pek-ethronos.mp3",
-    "audioLength": 1210.331425,
-    "hymnId": "pek-ethronos"
+    "active": true,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
   },
   {
     "id": "cantor-ibrahim_phai-etaf-enf",
     "hymnId": "phai-etaf-enf",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_phai-etaf-enf_markers.txt",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_phai-etaf-enf.mp3",
+    "markersCount": 46,
+    "audioLength": 459.493875,
+    "lyricsMapping": [],
+    "cantorId": "cantor-ibrahim",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "markers": [
       13.197279,
       28.027211,
@@ -2583,21 +2663,28 @@
       397.571508,
       413.788622
     ],
-    "mode": "learn",
-    "lyricsMapping": [],
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_phai-etaf-enf.mp3",
     "active": true,
-    "cantorId": "cantor-ibrahim",
-    "markersCount": 46,
-    "lyricsMappingUrl": "",
-    "updatedAt": {
-      "seconds": 1793561356,
-      "nanoseconds": 988000000
-    },
-    "audioLength": 459.493875
+    "mode": "learn"
   },
   {
     "id": "cantor-ibrahim_pi-mairomi",
+    "mode": "learn",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "active": true,
+    "cantorId": "cantor-ibrahim",
+    "lyricsMapping": [
+      0,
+      5,
+      10,
+      14,
+      19,
+      23,
+      27,
+      31
+    ],
     "markers": [
       15.736961,
       29.614512,
@@ -2634,62 +2721,13 @@
       547.684832,
       566.09753
     ],
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_pi-mairomi_lyrics_markers.txt",
-    "active": true,
     "audioLength": 597.420375,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_pi-mairomi.mp3",
-    "lyricsMapping": [
-      0,
-      5,
-      10,
-      14,
-      19,
-      23,
-      27,
-      31
-    ],
     "markersCount": 34,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_pi-mairomi_markers.txt",
-    "hymnId": "pi-mairomi",
-    "updatedAt": {
-      "seconds": 1793561358,
-      "nanoseconds": 156000000
-    },
-    "mode": "learn",
-    "cantorId": "cantor-ibrahim"
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_pi-mairomi.mp3",
+    "hymnId": "pi-mairomi"
   },
   {
     "id": "cantor-ibrahim_praxeon-ton",
-    "active": true,
-    "mode": "learn",
-    "cantorId": "cantor-ibrahim",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_praxeon-ton_lyrics_markers.txt",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_praxeon-ton_markers.txt",
-    "markersCount": 245,
-    "hymnId": "praxeon-ton",
-    "lyricsMapping": [
-      0,
-      20,
-      80,
-      85,
-      98,
-      102,
-      117,
-      137,
-      142,
-      147,
-      148,
-      176,
-      178,
-      196,
-      208,
-      212,
-      -1
-    ],
-    "updatedAt": {
-      "seconds": 1794287382,
-      "nanoseconds": 691000000
-    },
     "markers": [
       12.768321,
       29.41219,
@@ -2908,16 +2946,125 @@
       2541.426275,
       2549.044932
     ],
-    "audioLength": 2560.0261,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_praxeon-ton.mp3"
+    "active": true,
+    "markersCount": 245,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_praxeon-ton.mp3",
+    "mode": "learn",
+    "lyricsMapping": [
+      0,
+      20,
+      80,
+      85,
+      98,
+      102,
+      117,
+      137,
+      142,
+      147,
+      148,
+      176,
+      178,
+      196,
+      208,
+      212,
+      -1
+    ],
+    "hymnId": "praxeon-ton",
+    "cantorId": "cantor-ibrahim",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioLength": 2560.0261
+  },
+  {
+    "id": "cantor-ibrahim_praxis-response-kiahk-1",
+    "updatedAt": {
+      "seconds": 1796077685,
+      "nanoseconds": 61000000
+    },
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_praxis-response-kiahk-1.mp3",
+    "cantorCloudActive": true,
+    "hymnId": "praxis-response-kiahk-1",
+    "markers": [
+      17.549,
+      46.77,
+      65.287
+    ],
+    "lyricsMapping": [],
+    "audioLength": 93.6,
+    "mode": "learn",
+    "cantorId": "cantor-ibrahim",
+    "active": true
+  },
+  {
+    "id": "cantor-ibrahim_praxis-response-kiahk-2",
+    "cantorCloudActive": true,
+    "hymnId": "praxis-response-kiahk-2",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_praxis-response-kiahk-2.mp3",
+    "updatedAt": {
+      "seconds": 1796073787,
+      "nanoseconds": 945000000
+    },
+    "mode": "learn",
+    "lyricsMapping": [],
+    "cantorId": "cantor-ibrahim",
+    "active": true,
+    "markers": [
+      19.756,
+      45.063,
+      63.039
+    ],
+    "audioLength": 90.750454
+  },
+  {
+    "id": "cantor-ibrahim_praxis-response-kiahk-4",
+    "lyricsMapping": [],
+    "mode": "learn",
+    "hymnId": "praxis-response-kiahk-4",
+    "cantorId": "cantor-ibrahim",
+    "cantorCloudActive": true,
+    "markers": [
+      15.116,
+      41.627,
+      56.32
+    ],
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_praxis-response-kiahk-4.mp3",
+    "updatedAt": {
+      "seconds": 1796077685,
+      "nanoseconds": 789000000
+    },
+    "audioLength": 118.95,
+    "active": true
   },
   {
     "id": "cantor-ibrahim_psalm-150-kiahk",
+    "markersCount": 46,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_psalm-150-kiahk.mp3",
+    "audioLength": 1013.23755,
+    "hymnId": "psalm-150-kiahk",
+    "mode": "learn",
+    "cantorId": "cantor-ibrahim",
     "active": true,
-    "updatedAt": {
-      "seconds": 1793683716,
-      "nanoseconds": 385000000
-    },
+    "lyricsMapping": [
+      0,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      38,
+      46
+    ],
     "markers": [
       16.143336,
       24.306601,
@@ -2966,41 +3113,26 @@
       945.890386,
       976.502631
     ],
-    "cantorId": "cantor-ibrahim",
-    "mode": "learn",
-    "hymnId": "psalm-150-kiahk",
-    "audioLength": 1013.23755,
-    "lyricsMapping": [
-      0,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      38,
-      46
-    ],
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_psalm-150-kiahk_lyrics_markers.txt",
-    "markersCount": 46,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_psalm-150-kiahk_markers.txt",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_psalm-150-kiahk.mp3"
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
   },
   {
     "id": "cantor-ibrahim_roumi-1",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-1_lyrics_markers.txt",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-1.mp3",
-    "cantorId": "cantor-ibrahim",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-1_markers.txt",
     "audioLength": 137.68,
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "hymnId": "roumi-1",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-1.mp3",
+    "mode": "learn",
     "markers": [
       18.66,
       37.45,
@@ -3009,27 +3141,15 @@
       95.64,
       114.94
     ],
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "active": true,
-    "mode": "learn",
-    "hymnId": "roumi-1",
     "updatedAt": {
-      "seconds": 1794591907,
-      "nanoseconds": 886000000
-    }
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "cantorId": "cantor-ibrahim",
+    "active": true
   },
   {
     "id": "cantor-ibrahim_roumi-2",
-    "mode": "learn",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-2_lyrics_markers.txt",
     "lyricsMapping": [
       0,
       1,
@@ -3039,14 +3159,6 @@
       5,
       6
     ],
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-2_markers.txt",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-2.mp3",
-    "active": true,
-    "updatedAt": {
-      "seconds": 1794591924,
-      "nanoseconds": 416000000
-    },
-    "audioLength": 138.3,
     "markers": [
       19.1,
       39.14,
@@ -3055,28 +3167,26 @@
       96.26,
       116.18
     ],
+    "active": true,
     "cantorId": "cantor-ibrahim",
-    "hymnId": "roumi-2"
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "mode": "learn",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-2.mp3",
+    "hymnId": "roumi-2",
+    "audioLength": 138.3
   },
   {
     "id": "cantor-ibrahim_roumi-3",
-    "mode": "learn",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-3_markers.txt",
-    "updatedAt": {
-      "seconds": 1794591940,
-      "nanoseconds": 145000000
-    },
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-3_lyrics_markers.txt",
     "audioLength": 131.13,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-3.mp3",
+    "mode": "learn",
     "markers": [
       18.02,
       37.2,
@@ -3086,20 +3196,7 @@
       109.6
     ],
     "active": true,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-3.mp3",
-    "cantorId": "cantor-ibrahim",
-    "hymnId": "roumi-3"
-  },
-  {
-    "id": "cantor-ibrahim_roumi-4",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-4_lyrics_markers.txt",
-    "mode": "learn",
-    "active": true,
-    "updatedAt": {
-      "seconds": 1794591950,
-      "nanoseconds": 906000000
-    },
-    "cantorId": "cantor-ibrahim",
+    "hymnId": "roumi-3",
     "lyricsMapping": [
       0,
       1,
@@ -3109,8 +3206,16 @@
       5,
       6
     ],
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-4.mp3",
+    "cantorId": "cantor-ibrahim"
+  },
+  {
+    "id": "cantor-ibrahim_roumi-4",
     "hymnId": "roumi-4",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-4.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "markers": [
       16.76,
       34.04,
@@ -3119,13 +3224,6 @@
       84.41,
       101.04
     ],
-    "audioLength": 120.96,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-4_markers.txt"
-  },
-  {
-    "id": "cantor-ibrahim_roumi-5",
-    "active": true,
-    "mode": "learn",
     "lyricsMapping": [
       0,
       1,
@@ -3135,12 +3233,24 @@
       5,
       6
     ],
+    "audioLength": 120.96,
+    "mode": "learn",
+    "cantorId": "cantor-ibrahim",
+    "active": true
+  },
+  {
+    "id": "cantor-ibrahim_roumi-5",
     "hymnId": "roumi-5",
-    "updatedAt": {
-      "seconds": 1794591962,
-      "nanoseconds": 939000000
-    },
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-5.mp3",
+    "cantorId": "cantor-ibrahim",
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
     "markers": [
       17.59,
       33.98,
@@ -3150,25 +3260,16 @@
       101.9
     ],
     "audioLength": 121.12,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-5_markers.txt",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-5_lyrics_markers.txt",
-    "cantorId": "cantor-ibrahim"
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-5.mp3",
+    "mode": "learn",
+    "active": true
   },
   {
     "id": "cantor-ibrahim_roumi-6",
-    "hymnId": "roumi-6",
-    "active": true,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-6_markers.txt",
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-6.mp3",
     "markers": [
       17.46,
       35.67,
@@ -3177,21 +3278,8 @@
       88.37,
       105.67
     ],
-    "mode": "learn",
-    "audioLength": 126.24,
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-6_lyrics_markers.txt",
-    "updatedAt": {
-      "seconds": 1794591973,
-      "nanoseconds": 275000000
-    },
-    "cantorId": "cantor-ibrahim"
-  },
-  {
-    "id": "cantor-ibrahim_roumi-7",
-    "hymnId": "roumi-7",
-    "mode": "learn",
+    "cantorId": "cantor-ibrahim",
     "active": true,
-    "audioLength": 128.89,
     "lyricsMapping": [
       0,
       1,
@@ -3201,6 +3289,31 @@
       5,
       6
     ],
+    "mode": "learn",
+    "hymnId": "roumi-6",
+    "audioLength": 126.24,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-6.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
+  },
+  {
+    "id": "cantor-ibrahim_roumi-7",
+    "mode": "learn",
+    "audioLength": 128.89,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-7.mp3",
+    "active": true,
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "hymnId": "roumi-7",
     "markers": [
       17.34,
       34.75,
@@ -3210,17 +3323,19 @@
       107.63
     ],
     "updatedAt": {
-      "seconds": 1794591983,
-      "nanoseconds": 237000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "cantorId": "cantor-ibrahim",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-7_markers.txt",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-7_lyrics_markers.txt",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-7.mp3"
+    "cantorId": "cantor-ibrahim"
   },
   {
     "id": "cantor-ibrahim_roumi-8",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-8.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "mode": "learn",
+    "active": true,
     "markers": [
       20.2,
       40.6,
@@ -3229,16 +3344,7 @@
       97.67,
       116.32
     ],
-    "cantorId": "cantor-ibrahim",
-    "audioLength": 138.36,
-    "mode": "learn",
-    "hymnId": "roumi-8",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-8_lyrics_markers.txt",
-    "updatedAt": {
-      "seconds": 1794591991,
-      "nanoseconds": 479000000
-    },
-    "active": true,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-8.mp3",
     "lyricsMapping": [
       0,
       1,
@@ -3248,11 +3354,16 @@
       5,
       6
     ],
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-8_markers.txt"
+    "audioLength": 138.36,
+    "hymnId": "roumi-8",
+    "cantorId": "cantor-ibrahim"
   },
   {
     "id": "cantor-ibrahim_roumi-9",
+    "hymnId": "roumi-9",
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-9.mp3",
     "audioLength": 142.26,
+    "mode": "learn",
     "lyricsMapping": [
       0,
       1,
@@ -3263,15 +3374,10 @@
       6
     ],
     "updatedAt": {
-      "seconds": 1794592002,
-      "nanoseconds": 232000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "mode": "learn",
     "cantorId": "cantor-ibrahim",
-    "active": true,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-9_markers.txt",
-    "lyricsMappingUrl": "markers/cantor-ibrahim/cantor-ibrahim_roumi-9_lyrics_markers.txt",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_roumi-9.mp3",
     "markers": [
       19.95,
       40.61,
@@ -3280,18 +3386,31 @@
       99.56,
       119.83
     ],
-    "hymnId": "roumi-9"
+    "active": true
+  },
+  {
+    "id": "cantor-ibrahim_sherat-kiahk",
+    "active": true,
+    "markers": [],
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_sherat-kiahk.mp3",
+    "mode": "listen",
+    "updatedAt": {
+      "seconds": 1796077687,
+      "nanoseconds": 471000000
+    },
+    "cantorCloudActive": true,
+    "lyricsMapping": [],
+    "audioLength": 2477.6,
+    "cantorId": "cantor-ibrahim",
+    "hymnId": "sherat-kiahk"
   },
   {
     "id": "cantor-ibrahim_sherat-lent",
     "audioLength": 1678.915916666667,
     "updatedAt": {
-      "seconds": 1793561344,
-      "nanoseconds": 689000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_sherat-lent.mp3",
-    "lyricsMappingUrl": "",
-    "mode": "learn",
     "markers": [
       7.217,
       18.373462,
@@ -3446,28 +3565,26 @@
       1655.773182,
       1664.163204
     ],
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_sherat-lent.mp3",
+    "mode": "learn",
     "active": true,
     "markersCount": 152,
-    "cantorId": "cantor-ibrahim",
+    "hymnId": "sherat-lent",
     "lyricsMapping": [],
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_sherat-lent_markers.txt",
-    "hymnId": "sherat-lent"
+    "cantorId": "cantor-ibrahim"
   },
   {
     "id": "cantor-ibrahim_stones",
-    "markersCount": 17,
+    "audioLength": 401.4759,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "lyricsMapping": [],
+    "markersCount": 17,
     "active": true,
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_stones.mp3",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_stones_markers.txt",
-    "audioLength": 401.4759,
-    "lyricsMappingUrl": "",
-    "mode": "learn",
-    "cantorId": "cantor-ibrahim",
-    "updatedAt": {
-      "seconds": 1793561365,
-      "nanoseconds": 53000000
-    },
+    "hymnId": "stones",
     "markers": [
       55.927356,
       82.114639,
@@ -3487,12 +3604,15 @@
       357.545824,
       366.822024
     ],
-    "hymnId": "stones"
+    "cantorId": "cantor-ibrahim",
+    "mode": "learn"
   },
   {
     "id": "cantor-ibrahim_tarh",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_tarh_markers.txt",
-    "audioLength": 1609.012291666667,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "markers": [
       18.548753,
       26.266653,
@@ -3590,30 +3710,20 @@
       1578.961099,
       1592.038196
     ],
-    "lyricsMapping": [],
-    "active": true,
-    "markersCount": 95,
     "cantorId": "cantor-ibrahim",
-    "lyricsMappingUrl": "",
-    "updatedAt": {
-      "seconds": 1793561315,
-      "nanoseconds": 35000000
-    },
+    "hymnId": "tarh",
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_tarh.mp3",
+    "audioLength": 1609.012291666667,
     "mode": "learn",
-    "hymnId": "tarh"
+    "active": true,
+    "lyricsMapping": [],
+    "markersCount": 95
   },
   {
     "id": "cantor-ibrahim_teen-anastaseen",
     "audioLength": 212.401625,
-    "markersCount": 11,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_teen-anastaseen_markers.txt",
+    "mode": "learn",
     "active": true,
-    "lyricsMappingUrl": "",
-    "updatedAt": {
-      "seconds": 1793561363,
-      "nanoseconds": 256000000
-    },
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_teen-anastaseen.mp3",
     "markers": [
       15.69161,
@@ -3628,44 +3738,43 @@
       168.410668,
       189.453752
     ],
-    "mode": "learn",
-    "hymnId": "teen-anastaseen",
+    "lyricsMapping": [],
     "cantorId": "cantor-ibrahim",
-    "lyricsMapping": []
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "markersCount": 11,
+    "hymnId": "teen-anastaseen"
   },
   {
     "id": "cantor-ibrahim_ton-seena",
+    "cantorId": "cantor-ibrahim",
     "mode": "learn",
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ton-seena.mp3",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_ton-seena_markers.txt",
     "hymnId": "ton-seena",
+    "audioLength": 81.711,
+    "markersCount": 4,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "active": true,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_ton-seena.mp3",
     "markers": [
       11.428161,
       25.124717,
       37.278501,
       58.820451
     ],
-    "audioLength": 81.711,
-    "lyricsMapping": [],
-    "cantorId": "cantor-ibrahim",
-    "markersCount": 4,
-    "updatedAt": {
-      "seconds": 1793561366,
-      "nanoseconds": 957000000
-    },
-    "lyricsMappingUrl": "",
-    "active": true
+    "lyricsMapping": []
   },
   {
     "id": "cantor-ibrahim_tou-lithou",
-    "audioLength": 150.857125,
-    "updatedAt": {
-      "seconds": 1793561367,
-      "nanoseconds": 920000000
-    },
     "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_tou-lithou.mp3",
-    "lyricsMappingUrl": "",
-    "mode": "learn",
+    "active": true,
+    "markersCount": 6,
+    "hymnId": "tou-lithou",
+    "lyricsMapping": [],
     "markers": [
       18.503401,
       36.870748,
@@ -3674,26 +3783,19 @@
       90.847701,
       121.180626
     ],
-    "active": true,
-    "lyricsMapping": [],
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "mode": "learn",
     "cantorId": "cantor-ibrahim",
-    "markersCount": 6,
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_tou-lithou_markers.txt",
-    "hymnId": "tou-lithou"
+    "audioLength": 150.857125
   },
   {
     "id": "cantor-ibrahim_tribes",
-    "mode": "learn",
-    "lyricsMapping": [],
-    "hymnId": "tribes",
-    "cantorId": "cantor-ibrahim",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_tribes_markers.txt",
-    "lyricsMappingUrl": "",
-    "markersCount": 15,
-    "audioLength": 421.694675,
     "updatedAt": {
-      "seconds": 1793561368,
-      "nanoseconds": 749000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
     "markers": [
       30.281824,
@@ -3712,14 +3814,18 @@
       363.531897,
       381.035651
     ],
+    "mode": "learn",
     "active": true,
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_tribes.mp3"
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_tribes.mp3",
+    "lyricsMapping": [],
+    "audioLength": 421.694675,
+    "markersCount": 15,
+    "hymnId": "tribes",
+    "cantorId": "cantor-ibrahim"
   },
   {
     "id": "cantor-ibrahim_yodas",
-    "markersUrl": "markers/cantor-ibrahim/cantor-ibrahim_yodas_markers.txt",
-    "active": true,
-    "lyricsMappingUrl": "",
+    "cantorId": "cantor-ibrahim",
     "markers": [
       12.970522,
       26.303855,
@@ -3754,13 +3860,14 @@
       442.140896,
       454.703254
     ],
-    "audioLength": 469.94285,
-    "updatedAt": {
-      "seconds": 1794287945,
-      "nanoseconds": 169000000
-    },
-    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_yodas.mp3",
     "hymnId": "yodas",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioLength": 469.94285,
+    "markersCount": 32,
+    "mode": "learn",
     "lyricsMapping": [
       0,
       2,
@@ -3771,43 +3878,27 @@
       26,
       27
     ],
-    "cantorId": "cantor-ibrahim",
-    "markersCount": 32,
-    "mode": "learn"
+    "active": true,
+    "audioUrl": "tracks/cantor-ibrahim/cantor-ibrahim_yodas.mp3"
   },
   {
     "id": "cantor-tharwat_avechnon",
+    "markersCount": 0,
+    "audioLength": 1146.801625,
+    "markers": [],
     "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_avechnon.mp3",
     "lyricsMapping": [],
-    "mode": "listen",
     "active": true,
-    "audioLength": 1146.801625,
+    "hymnId": "avechnon",
+    "mode": "listen",
     "updatedAt": {
-      "seconds": 1793561321,
-      "nanoseconds": 871000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "markersCount": 0,
-    "markers": [],
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_avechnon_markers.txt",
-    "cantorId": "cantor-tharwat",
-    "lyricsMappingUrl": "",
-    "hymnId": "avechnon"
+    "cantorId": "cantor-tharwat"
   },
   {
     "id": "cantor-tharwat_doxology-lazarus-saturday",
-    "cantorId": "cantor-tharwat",
-    "active": true,
-    "lyricsMappingUrl": "",
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-    ],
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_doxology-lazarus-saturday_markers.txt",
-    "audioLength": 112.1175,
     "markersCount": 0,
     "markers": [
       19.686,
@@ -3816,53 +3907,84 @@
       75.099,
       94.291
     ],
-    "hymnId": "doxology-lazarus-saturday",
+    "audioLength": 112.1175,
     "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_doxology-lazarus-saturday.mp3",
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "active": true,
+    "mode": "learn",
+    "hymnId": "doxology-lazarus-saturday",
     "updatedAt": {
-      "seconds": 1794584524,
-      "nanoseconds": 795000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "mode": "learn"
+    "cantorId": "cantor-tharwat"
   },
   {
     "id": "cantor-tharwat_ethvetee-general-funeral",
-    "updatedAt": {
-      "seconds": 1793561327,
-      "nanoseconds": 228000000
-    },
     "active": true,
-    "markersCount": 0,
+    "markers": [],
     "cantorId": "cantor-tharwat",
-    "lyricsMapping": [],
     "mode": "listen",
+    "lyricsMapping": [],
     "audioLength": 564.6105625,
-    "lyricsMappingUrl": "",
+    "markersCount": 0,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_ethvetee-general-funeral.mp3",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_ethvetee-general-funeral_markers.txt",
-    "hymnId": "ethvetee-general-funeral",
-    "markers": []
+    "hymnId": "ethvetee-general-funeral"
   },
   {
     "id": "cantor-tharwat_ethvetee-good-friday",
-    "mode": "listen",
-    "updatedAt": {
-      "seconds": 1793561328,
-      "nanoseconds": 694000000
-    },
-    "lyricsMappingUrl": "",
-    "lyricsMapping": [],
-    "audioLength": 522.3183125,
-    "cantorId": "cantor-tharwat",
-    "hymnId": "ethvetee-good-friday",
-    "markers": [],
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_ethvetee-good-friday.mp3",
     "active": true,
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_ethvetee-good-friday_markers.txt",
-    "markersCount": 0
+    "lyricsMapping": [],
+    "mode": "listen",
+    "markersCount": 0,
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_ethvetee-good-friday.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "markers": [],
+    "hymnId": "ethvetee-good-friday",
+    "cantorId": "cantor-tharwat",
+    "audioLength": 522.3183125
   },
   {
     "id": "cantor-tharwat_lazaros-amou",
     "audioLength": 624.195875,
+    "markersCount": 13,
+    "cantorId": "cantor-tharwat",
+    "active": true,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "markers": [
+      48.55,
+      93.35,
+      139.55,
+      184.75,
+      230.05,
+      272.8,
+      319.95,
+      363.15,
+      408.6,
+      450.45,
+      494.6,
+      536.45,
+      579.3
+    ],
+    "hymnId": "lazaros-amou",
+    "mode": "listen",
     "lyricsMapping": [
       0,
       1,
@@ -3880,39 +4002,13 @@
       13,
       -1
     ],
-    "updatedAt": {
-      "seconds": 1793561340,
-      "nanoseconds": 230000000
-    },
-    "cantorId": "cantor-tharwat",
-    "active": true,
-    "mode": "listen",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_lazaros-amou_markers.txt",
-    "markersCount": 13,
-    "lyricsMappingUrl": "",
-    "markers": [
-      48.55,
-      93.35,
-      139.55,
-      184.75,
-      230.05,
-      272.8,
-      319.95,
-      363.15,
-      408.6,
-      450.45,
-      494.6,
-      536.45,
-      579.3
-    ],
-    "hymnId": "lazaros-amou",
     "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_lazaros-amou.mp3"
   },
   {
     "id": "cantor-tharwat_moaqab-1",
-    "hymnId": "moaqab-1",
     "audioLength": 212.9,
-    "cantorId": "cantor-tharwat",
+    "hymnId": "moaqab-1",
+    "mode": "learn",
     "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-1.mp3",
     "lyricsMapping": [
       0,
@@ -3925,11 +4021,6 @@
       7,
       8
     ],
-    "active": true,
-    "updatedAt": {
-      "seconds": 1794108739,
-      "nanoseconds": 723000000
-    },
     "markers": [
       26.183,
       51.124,
@@ -3940,12 +4031,28 @@
       166.534,
       187.836
     ],
-    "mode": "learn",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-1_lyrics_markers.txt",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-1_markers.txt"
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "cantorId": "cantor-tharwat",
+    "active": true
   },
   {
     "id": "cantor-tharwat_moaqab-2",
+    "markers": [
+      24.5,
+      48.06,
+      70.1,
+      91.007,
+      112.595,
+      133.632,
+      154.699,
+      176.616,
+      196.622
+    ],
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-2.mp3",
+    "active": true,
     "lyricsMapping": [
       0,
       1,
@@ -3958,32 +4065,20 @@
       8,
       9
     ],
-    "updatedAt": {
-      "seconds": 1794203878,
-      "nanoseconds": 671000000
-    },
-    "markers": [
-      24.5,
-      48.06,
-      70.1,
-      91.007,
-      112.595,
-      133.632,
-      154.699,
-      176.616,
-      196.622
-    ],
     "mode": "learn",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-2_lyrics_markers.txt",
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-2.mp3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "audioLength": 219.8,
-    "active": true,
     "hymnId": "moaqab-2",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-2_markers.txt",
     "cantorId": "cantor-tharwat"
   },
   {
     "id": "cantor-tharwat_moaqab-3",
+    "hymnId": "moaqab-3",
+    "mode": "learn",
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-3.mp3",
     "markers": [
       19.912,
       39.577,
@@ -3994,16 +4089,7 @@
       131.917
     ],
     "audioLength": 152.5,
-    "mode": "learn",
     "cantorId": "cantor-tharwat",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-3_lyrics_markers.txt",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-3_markers.txt",
-    "active": true,
-    "updatedAt": {
-      "seconds": 1794111211,
-      "nanoseconds": 63000000
-    },
-    "hymnId": "moaqab-3",
     "lyricsMapping": [
       0,
       1,
@@ -4014,10 +4100,24 @@
       6,
       7
     ],
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-3.mp3"
+    "active": true,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
   },
   {
     "id": "cantor-tharwat_moaqab-4",
+    "cantorId": "cantor-tharwat",
+    "hymnId": "moaqab-4",
+    "audioLength": 156.1,
+    "mode": "learn",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "active": true,
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-4.mp3",
     "markers": [
       18.031,
       35.602,
@@ -4028,8 +4128,6 @@
       120.373,
       137.099
     ],
-    "audioLength": 156.1,
-    "hymnId": "moaqab-4",
     "lyricsMapping": [
       0,
       1,
@@ -4040,23 +4138,12 @@
       6,
       7,
       8
-    ],
-    "mode": "learn",
-    "active": true,
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-4_markers.txt",
-    "cantorId": "cantor-tharwat",
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-4.mp3",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-4_lyrics_markers.txt",
-    "updatedAt": {
-      "seconds": 1794111424,
-      "nanoseconds": 866000000
-    }
+    ]
   },
   {
     "id": "cantor-tharwat_moaqab-5",
-    "mode": "learn",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-5_lyrics_markers.txt",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-5_markers.txt",
+    "hymnId": "moaqab-5",
+    "audioLength": 166.8,
     "markers": [
       21.883,
       43.134,
@@ -4066,11 +4153,13 @@
       125.06,
       144.939
     ],
-    "active": true,
+    "cantorId": "cantor-tharwat",
     "updatedAt": {
-      "seconds": 1794111623,
-      "nanoseconds": 988000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-5.mp3",
+    "mode": "learn",
     "lyricsMapping": [
       0,
       1,
@@ -4081,33 +4170,12 @@
       6,
       7
     ],
-    "cantorId": "cantor-tharwat",
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-5.mp3",
-    "audioLength": 166.8,
-    "hymnId": "moaqab-5"
+    "active": true
   },
   {
     "id": "cantor-tharwat_moaqab-6",
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-6.mp3",
     "audioLength": 163.9,
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-6_markers.txt",
-    "updatedAt": {
-      "seconds": 1794111901,
-      "nanoseconds": 745000000
-    },
-    "mode": "learn",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-6_lyrics_markers.txt",
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
-    "active": true,
-    "cantorId": "cantor-tharwat",
     "markers": [
       21.204,
       41.946,
@@ -4117,30 +4185,9 @@
       122.343,
       141.583
     ],
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-6.mp3",
-    "hymnId": "moaqab-6"
-  },
-  {
-    "id": "cantor-tharwat_moaqab-7",
-    "updatedAt": {
-      "seconds": 1794112222,
-      "nanoseconds": 266000000
-    },
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-7_lyrics_markers.txt",
+    "hymnId": "moaqab-6",
     "active": true,
     "cantorId": "cantor-tharwat",
-    "markers": [
-      20.838,
-      40.448,
-      60.803,
-      82.482,
-      102.402,
-      122.24,
-      143.166
-    ],
-    "audioLength": 166,
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-7.mp3",
-    "hymnId": "moaqab-7",
     "lyricsMapping": [
       0,
       1,
@@ -4152,11 +4199,46 @@
       7
     ],
     "mode": "learn",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-7_markers.txt"
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
+  },
+  {
+    "id": "cantor-tharwat_moaqab-7",
+    "hymnId": "moaqab-7",
+    "audioLength": 166,
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-7.mp3",
+    "markers": [
+      20.838,
+      40.448,
+      60.803,
+      82.482,
+      102.402,
+      122.24,
+      143.166
+    ],
+    "mode": "learn",
+    "cantorId": "cantor-tharwat",
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "active": true
   },
   {
     "id": "cantor-tharwat_moaqab-8",
-    "mode": "learn",
+    "cantorId": "cantor-tharwat",
     "lyricsMapping": [
       0,
       1,
@@ -4168,7 +4250,13 @@
       7,
       8
     ],
-    "cantorId": "cantor-tharwat",
+    "hymnId": "moaqab-8",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "active": true,
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-8.mp3",
     "markers": [
       19.454,
       38.808,
@@ -4179,20 +4267,15 @@
       134.874,
       155.075
     ],
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-8.mp3",
-    "audioLength": 176.9,
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-8_lyrics_markers.txt",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-8_markers.txt",
-    "hymnId": "moaqab-8",
-    "active": true,
-    "updatedAt": {
-      "seconds": 1794204181,
-      "nanoseconds": 729000000
-    }
+    "mode": "learn",
+    "audioLength": 176.9
   },
   {
     "id": "cantor-tharwat_moaqab-9",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-9_lyrics_markers.txt",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "markers": [
       21.18,
       42.231,
@@ -4201,7 +4284,9 @@
       104.002,
       123.991
     ],
-    "mode": "learn",
+    "cantorId": "cantor-tharwat",
+    "active": true,
+    "hymnId": "moaqab-9",
     "lyricsMapping": [
       0,
       1,
@@ -4211,137 +4296,123 @@
       5,
       6
     ],
-    "updatedAt": {
-      "seconds": 1794114311,
-      "nanoseconds": 948000000
-    },
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_moaqab-9_markers.txt",
+    "mode": "learn",
     "audioLength": 147.2,
-    "hymnId": "moaqab-9",
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-9.mp3",
-    "cantorId": "cantor-tharwat",
-    "active": true
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_moaqab-9.mp3"
   },
   {
     "id": "cantor-tharwat_mournful-tai-shouri",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_mournful-tai-shouri_markers.txt",
-    "active": true,
-    "lyricsMappingUrl": "",
-    "audioLength": 661.524875,
-    "markers": [],
-    "updatedAt": {
-      "seconds": 1793561348,
-      "nanoseconds": 157000000
-    },
     "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_mournful-tai-shouri.mp3",
-    "hymnId": "mournful-tai-shouri",
-    "lyricsMapping": [],
-    "cantorId": "cantor-tharwat",
     "markersCount": 0,
+    "hymnId": "mournful-tai-shouri",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "lyricsMapping": [],
+    "active": true,
+    "audioLength": 661.524875,
+    "cantorId": "cantor-tharwat",
+    "markers": [],
     "mode": "listen"
   },
   {
     "id": "cantor-tharwat_mournful-ti-shouri",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_mournful-ti-shouri_markers.txt",
+    "cantorId": "cantor-tharwat",
     "lyricsMapping": [],
-    "updatedAt": {
-      "seconds": 1793561349,
-      "nanoseconds": 642000000
-    },
+    "markersCount": 0,
     "active": true,
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_mournful-ti-shouri.mp3",
+    "hymnId": "mournful-ti-shouri",
     "mode": "listen",
     "markers": [],
-    "cantorId": "cantor-tharwat",
-    "markersCount": 0,
     "audioLength": 374.46525,
-    "hymnId": "mournful-ti-shouri",
-    "lyricsMappingUrl": ""
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_mournful-ti-shouri.mp3"
   },
   {
     "id": "cantor-tharwat_omonogenees",
-    "cantorId": "cantor-tharwat",
     "active": true,
+    "markers": [],
     "lyricsMapping": [],
-    "audioLength": 858.72325,
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_omonogenees.mp3",
     "mode": "listen",
-    "lyricsMappingUrl": "",
+    "cantorId": "cantor-tharwat",
     "markersCount": 0,
     "updatedAt": {
-      "seconds": 1793561350,
-      "nanoseconds": 724000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
     "hymnId": "omonogenees",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_omonogenees_markers.txt",
-    "markers": [],
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_omonogenees.mp3"
+    "audioLength": 858.72325
   },
   {
     "id": "cantor-tharwat_pek-ethronos",
-    "active": true,
-    "markers": [],
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_pek-ethronos_markers.txt",
     "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_pek-ethronos.mp3",
-    "lyricsMapping": [],
-    "hymnId": "pek-ethronos",
-    "mode": "listen",
-    "cantorId": "cantor-tharwat",
-    "lyricsMappingUrl": "",
     "markersCount": 0,
+    "markers": [],
+    "mode": "listen",
+    "active": true,
+    "lyricsMapping": [],
+    "audioLength": 1132.9305625,
+    "hymnId": "pek-ethronos",
+    "cantorId": "cantor-tharwat",
     "updatedAt": {
-      "seconds": 1793561356,
-      "nanoseconds": 64000000
-    },
-    "audioLength": 1132.9305625
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
   },
   {
     "id": "cantor-tharwat_phai-etaf-enf",
-    "hymnId": "phai-etaf-enf",
-    "markersCount": 0,
-    "audioLength": 399.3860625,
-    "updatedAt": {
-      "seconds": 1793561357,
-      "nanoseconds": 158000000
-    },
-    "lyricsMapping": [],
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_phai-etaf-enf.mp3",
     "markers": [],
-    "lyricsMappingUrl": "",
-    "mode": "listen",
+    "audioLength": 399.3860625,
     "active": true,
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_phai-etaf-enf_markers.txt",
-    "cantorId": "cantor-tharwat"
+    "markersCount": 0,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "cantorId": "cantor-tharwat",
+    "lyricsMapping": [],
+    "hymnId": "phai-etaf-enf",
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_phai-etaf-enf.mp3",
+    "mode": "listen"
   },
   {
     "id": "cantor-tharwat_praxis-response-lazarus-saturday",
-    "mode": "listen",
-    "markersCount": 0,
-    "audioLength": 119.5363125,
-    "hymnId": "praxis-response-lazarus-saturday",
-    "cantorId": "cantor-tharwat",
     "updatedAt": {
-      "seconds": 1793561360,
-      "nanoseconds": 223000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "lyricsMappingUrl": "",
+    "markers": [],
+    "cantorId": "cantor-tharwat",
     "active": true,
     "lyricsMapping": [],
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_praxis-response-lazarus-saturday_markers.txt",
-    "markers": [],
+    "hymnId": "praxis-response-lazarus-saturday",
+    "mode": "listen",
+    "audioLength": 119.5363125,
+    "markersCount": 0,
     "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_praxis-response-lazarus-saturday.mp3"
   },
   {
     "id": "cantor-tharwat_roumi-1",
     "hymnId": "roumi-1",
-    "audioLength": 168.3,
     "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-1.mp3",
-    "cantorId": "cantor-tharwat",
     "updatedAt": {
-      "seconds": 1794106974,
-      "nanoseconds": 48000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "active": true,
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-1_lyrics_markers.txt",
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
     "markers": [
       25.48,
       50.25,
@@ -4351,7 +4422,60 @@
       144.277
     ],
     "mode": "learn",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-1_markers.txt",
+    "audioLength": 168.3,
+    "cantorId": "cantor-tharwat",
+    "active": true
+  },
+  {
+    "id": "cantor-tharwat_roumi-2",
+    "audioLength": 153,
+    "hymnId": "roumi-2",
+    "mode": "learn",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-2.mp3",
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "cantorId": "cantor-tharwat",
+    "active": true,
+    "markers": [
+      23.2,
+      45.9,
+      67.177,
+      87.975,
+      109.067,
+      130.015
+    ]
+  },
+  {
+    "id": "cantor-tharwat_roumi-3",
+    "active": true,
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-3.mp3",
+    "mode": "learn",
+    "audioLength": 147.2,
+    "markers": [
+      21.881,
+      43.927,
+      63.435,
+      83.803,
+      104.039,
+      124.449
+    ],
+    "cantorId": "cantor-tharwat",
+    "hymnId": "roumi-3",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "lyricsMapping": [
       0,
       1,
@@ -4363,71 +4487,8 @@
     ]
   },
   {
-    "id": "cantor-tharwat_roumi-2",
-    "markers": [
-      23.2,
-      45.9,
-      67.177,
-      87.975,
-      109.067,
-      130.015
-    ],
-    "hymnId": "roumi-2",
-    "mode": "learn",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-2_markers.txt",
-    "active": true,
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "updatedAt": {
-      "seconds": 1794110775,
-      "nanoseconds": 641000000
-    },
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-2.mp3",
-    "audioLength": 153,
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-2_lyrics_markers.txt",
-    "cantorId": "cantor-tharwat"
-  },
-  {
-    "id": "cantor-tharwat_roumi-3",
-    "cantorId": "cantor-tharwat",
-    "active": true,
-    "markers": [
-      21.881,
-      43.927,
-      63.435,
-      83.803,
-      104.039,
-      124.449
-    ],
-    "hymnId": "roumi-3",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-3_markers.txt",
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-3.mp3",
-    "audioLength": 147.2,
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-3_lyrics_markers.txt",
-    "mode": "learn",
-    "updatedAt": {
-      "seconds": 1794110957,
-      "nanoseconds": 647000000
-    }
-  },
-  {
     "id": "cantor-tharwat_roumi-4",
+    "active": true,
     "markers": [
       21.462,
       42.834,
@@ -4436,8 +4497,14 @@
       104.632,
       124.766
     ],
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-4.mp3",
+    "mode": "learn",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "audioLength": 147.4,
-    "hymnId": "roumi-4",
+    "cantorId": "cantor-tharwat",
     "lyricsMapping": [
       0,
       1,
@@ -4447,22 +4514,10 @@
       5,
       6
     ],
-    "mode": "learn",
-    "active": true,
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-4_markers.txt",
-    "cantorId": "cantor-tharwat",
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-4.mp3",
-    "updatedAt": {
-      "seconds": 1794111297,
-      "nanoseconds": 603000000
-    },
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-4_lyrics_markers.txt"
+    "hymnId": "roumi-4"
   },
   {
     "id": "cantor-tharwat_roumi-5",
-    "mode": "learn",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-5_lyrics_markers.txt",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-5_markers.txt",
     "markers": [
       23.333,
       45.273,
@@ -4473,9 +4528,14 @@
     ],
     "active": true,
     "updatedAt": {
-      "seconds": 1794111532,
-      "nanoseconds": 321000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-5.mp3",
+    "audioLength": 154.4,
+    "mode": "learn",
+    "cantorId": "cantor-tharwat",
+    "hymnId": "roumi-5",
     "lyricsMapping": [
       0,
       1,
@@ -4484,34 +4544,11 @@
       4,
       5,
       6
-    ],
-    "cantorId": "cantor-tharwat",
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-5.mp3",
-    "audioLength": 154.4,
-    "hymnId": "roumi-5"
+    ]
   },
   {
     "id": "cantor-tharwat_roumi-6",
-    "cantorId": "cantor-tharwat",
-    "hymnId": "roumi-6",
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-6_markers.txt",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-6_lyrics_markers.txt",
-    "mode": "learn",
     "active": true,
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-6.mp3",
-    "updatedAt": {
-      "seconds": 1794111712,
-      "nanoseconds": 78000000
-    },
     "markers": [
       21.862,
       43.33,
@@ -4520,21 +4557,6 @@
       105.807,
       126.029
     ],
-    "audioLength": 149.1
-  },
-  {
-    "id": "cantor-tharwat_roumi-7",
-    "mode": "learn",
-    "audioLength": 140.8,
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-7_markers.txt",
-    "markers": [
-      20.135,
-      40.151,
-      60.861,
-      80.129,
-      99.856,
-      119.376
-    ],
     "lyricsMapping": [
       0,
       1,
@@ -4544,18 +4566,66 @@
       5,
       6
     ],
+    "cantorId": "cantor-tharwat",
     "updatedAt": {
-      "seconds": 1794112031,
-      "nanoseconds": 163000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "mode": "learn",
+    "audioLength": 149.1,
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-6.mp3",
+    "hymnId": "roumi-6"
+  },
+  {
+    "id": "cantor-tharwat_roumi-7",
+    "mode": "learn",
+    "active": true,
+    "cantorId": "cantor-tharwat",
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "audioLength": 140.8,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
     "hymnId": "roumi-7",
-    "cantorId": "cantor-tharwat",
-    "active": true,
     "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-7.mp3",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-7_lyrics_markers.txt"
+    "markers": [
+      20.135,
+      40.151,
+      60.861,
+      80.129,
+      99.856,
+      119.376
+    ]
   },
   {
     "id": "cantor-tharwat_roumi-8",
+    "mode": "learn",
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-8.mp3",
+    "hymnId": "roumi-8",
+    "active": true,
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "cantorId": "cantor-tharwat",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "markers": [
       22.072,
       42.16,
@@ -4564,45 +4634,13 @@
       101.013,
       120.891
     ],
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-8_lyrics_markers.txt",
-    "hymnId": "roumi-8",
-    "audioLength": 142.8,
-    "updatedAt": {
-      "seconds": 1794112307,
-      "nanoseconds": 712000000
-    },
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-8_markers.txt",
-    "cantorId": "cantor-tharwat",
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "mode": "learn",
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-8.mp3",
-    "active": true
+    "audioLength": 142.8
   },
   {
     "id": "cantor-tharwat_roumi-9",
-    "updatedAt": {
-      "seconds": 1794114073,
-      "nanoseconds": 662000000
-    },
-    "active": true,
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-9.mp3",
-    "lyricsMapping": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
+    "cantorId": "cantor-tharwat",
+    "audioLength": 143.85,
+    "hymnId": "roumi-9",
     "markers": [
       21.29,
       41.39,
@@ -4611,22 +4649,32 @@
       101.641,
       121.608
     ],
-    "cantorId": "cantor-tharwat",
-    "hymnId": "roumi-9",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-9_markers.txt",
     "mode": "learn",
-    "lyricsMappingUrl": "markers/cantor-tharwat/cantor-tharwat_roumi-9_lyrics_markers.txt",
-    "audioLength": 143.85
+    "lyricsMapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "active": true,
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_roumi-9.mp3"
   },
   {
     "id": "cantor-tharwat_ti-epistolee",
+    "hymnId": "ti-epistolee",
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_ti-epistolee.mp3",
     "cantorId": "cantor-tharwat",
-    "lyricsMappingUrl": "",
-    "active": true,
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_ti-epistolee_markers.txt",
-    "lyricsMapping": [],
-    "audioLength": 572.76,
+    "mode": "learn",
     "markersCount": 45,
+    "lyricsMapping": [],
+    "active": true,
     "markers": [
       13.995947,
       23.519756,
@@ -4674,52 +4722,97 @@
       527.767449,
       540.465862
     ],
-    "hymnId": "ti-epistolee",
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_ti-epistolee.mp3",
+    "audioLength": 572.76,
     "updatedAt": {
-      "seconds": 1793561366,
-      "nanoseconds": 98000000
-    },
-    "mode": "learn"
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
   },
   {
     "id": "cantor-tharwat_verses-of-cymbals-lazarus-saturday",
-    "active": true,
-    "lyricsMappingUrl": "",
-    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_verses-of-cymbals-lazarus-saturday.mp3",
-    "updatedAt": {
-      "seconds": 1793561369,
-      "nanoseconds": 60000000
-    },
     "cantorId": "cantor-tharwat",
-    "hymnId": "verses-of-cymbals-lazarus-saturday",
-    "markersUrl": "markers/cantor-tharwat/cantor-tharwat_verses-of-cymbals-lazarus-saturday_markers.txt",
-    "lyricsMapping": [],
     "markersCount": 0,
-    "markers": [],
     "audioLength": 20.8979375,
-    "mode": "listen"
+    "markers": [],
+    "hymnId": "verses-of-cymbals-lazarus-saturday",
+    "mode": "listen",
+    "lyricsMapping": [],
+    "active": true,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioUrl": "tracks/cantor-tharwat/cantor-tharwat_verses-of-cymbals-lazarus-saturday.mp3"
+  },
+  {
+    "id": "cantor-zaher_aspasmos-adam-kiahk-1",
+    "mode": "listen",
+    "audioUrl": "tracks/cantor-zaher/cantor-zaher_aspasmos-adam-kiahk-1.mp3",
+    "hymnId": "aspasmos-adam-kiahk-1",
+    "updatedAt": {
+      "seconds": 1796077684,
+      "nanoseconds": 240000000
+    },
+    "cantorId": "cantor-zaher",
+    "active": true,
+    "cantorCloudActive": true,
+    "markers": [],
+    "audioLength": 159.3,
+    "lyricsMapping": []
   },
   {
     "id": "cantor-zaher_je-efesmaroout-kiahk-weekdays",
+    "audioLength": 114.15,
     "updatedAt": {
       "seconds": 1794198877,
       "nanoseconds": 775000000
     },
-    "cantorId": "cantor-zaher",
     "audioUrl": "tracks/cantor-zaher/cantor-zaher_je-efesmaroout-kiahk-weekdays.mp3",
     "hymnId": "je-efesmaroout-kiahk-weekdays",
-    "audioLength": 114.15,
-    "mode": "learn",
-    "lyricsMapping": [],
     "markers": [
       22.446,
       52.408,
       80.68
-    ]
+    ],
+    "lyricsMapping": [],
+    "cantorId": "cantor-zaher",
+    "mode": "learn"
+  },
+  {
+    "id": "cantor-zaher_kiahk-mohayar",
+    "updatedAt": {
+      "seconds": 1796077686,
+      "nanoseconds": 362000000
+    },
+    "active": true,
+    "audioLength": 53.6,
+    "mode": "listen",
+    "cantorId": "cantor-zaher",
+    "markers": [],
+    "audioUrl": "tracks/cantor-zaher/cantor-zaher_kiahk-mohayar.mp3",
+    "lyricsMapping": [],
+    "hymnId": "kiahk-mohayar",
+    "cantorCloudActive": true
   },
   {
     "id": "cantor-zaher_ti-parthenos-kiahk-weekdays",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "audioLength": 911.34,
+    "mode": "learn",
+    "cantorId": "cantor-zaher",
+    "markers": [
+      118,
+      235.15,
+      349.388,
+      462.224,
+      575.35,
+      686.029,
+      797.4,
+      840.6
+    ],
     "audioUrl": "tracks/cantor-zaher/cantor-zaher_ti-parthenos-kiahk-weekdays.mp3",
     "lyricsMapping": [
       0,
@@ -4731,44 +4824,10 @@
       6,
       7
     ],
-    "updatedAt": {
-      "seconds": 1794181197,
-      "nanoseconds": 69000000
-    },
-    "markers": [
-      118,
-      235.15,
-      349.388,
-      462.224,
-      575.35,
-      686.029,
-      797.4,
-      840.6
-    ],
-    "cantorId": "cantor-zaher",
-    "hymnId": "ti-parthenos-kiahk-weekdays",
-    "markersUrl": "markers/cantor-zaher/cantor-zaher_ti-parthenos-kiahk-weekdays_markers.txt",
-    "mode": "learn",
-    "lyricsMappingUrl": "markers/cantor-zaher/cantor-zaher_ti-parthenos-kiahk-weekdays_lyrics_markers.txt",
-    "audioLength": 911.34
+    "hymnId": "ti-parthenos-kiahk-weekdays"
   },
   {
     "id": "hics_doxology-1-kiahk",
-    "hymnId": "doxology-1-kiahk",
-    "markersUrl": "markers/hics/hics_doxology-1-kiahk_markers.txt",
-    "markers": [
-      21.85,
-      42.3,
-      61.9,
-      81.55,
-      100.25,
-      119.4,
-      137.15,
-      155.45,
-      173.4,
-      191.6,
-      209.18
-    ],
     "lyricsMapping": [
       0,
       1,
@@ -4784,23 +4843,45 @@
       11,
       -1
     ],
-    "mode": "learn",
-    "audioUrl": "tracks/hics/hics_doxology-1-kiahk.mp3",
     "active": true,
+    "markers": [
+      21.85,
+      42.3,
+      61.9,
+      81.55,
+      100.25,
+      119.4,
+      137.15,
+      155.45,
+      173.4,
+      191.6,
+      209.18
+    ],
     "cantorId": "hics",
+    "mode": "learn",
+    "audioLength": 226.25,
     "markersCount": 11,
-    "lyricsMappingUrl": "markers/hics/hics_doxology-1-kiahk_lyrics_markers.txt",
+    "audioUrl": "tracks/hics/hics_doxology-1-kiahk.mp3",
+    "hymnId": "doxology-1-kiahk",
     "updatedAt": {
-      "seconds": 1793561329,
-      "nanoseconds": 638000000
-    },
-    "audioLength": 226.25
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
   },
   {
     "id": "hics_enthoten-dhe",
+    "audioLength": 924.504,
+    "hymnId": "enthoten-dhe",
+    "mode": "learn",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
     "audioUrl": "tracks/hics/hics_enthoten-dhe.mp3",
+    "cantorId": "hics",
+    "lyricsMapping": [],
+    "markersCount": 53,
     "active": true,
-    "lyricsMappingUrl": "",
     "markers": [
       20.344847,
       33.768884,
@@ -4855,120 +4936,110 @@
       866.534698,
       874.545196,
       911.876587
-    ],
-    "cantorId": "hics",
-    "hymnId": "enthoten-dhe",
-    "audioLength": 924.504,
-    "markersCount": 53,
-    "lyricsMapping": [],
-    "mode": "learn",
-    "markersUrl": "markers/hics/hics_enthoten-dhe_markers.txt",
-    "updatedAt": {
-      "seconds": 1793561324,
-      "nanoseconds": 931000000
-    }
+    ]
   },
   {
     "id": "hics_genethlion",
     "audioLength": 602.749375,
     "mode": "listen",
-    "markers": [],
-    "cantorId": "hics",
-    "lyricsMappingUrl": "",
-    "markersUrl": "markers/hics/hics_genethlion_markers.txt",
-    "hymnId": "genethlion",
-    "lyricsMapping": [],
-    "audioUrl": "tracks/hics/hics_genethlion.mp3",
-    "markersCount": 0,
     "active": true,
+    "markersCount": 0,
+    "cantorId": "hics",
     "updatedAt": {
-      "seconds": 1793561330,
-      "nanoseconds": 796000000
-    }
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "hymnId": "genethlion",
+    "audioUrl": "tracks/hics/hics_genethlion.mp3",
+    "markers": [],
+    "lyricsMapping": []
   },
   {
     "id": "hics_je-efesmaroout-lent-weekdays",
-    "active": true,
-    "markers": [],
+    "mode": "listen",
+    "cantorId": "hics",
+    "hymnId": "je-efesmaroout-lent-weekdays",
+    "lyricsMapping": [],
     "audioUrl": "tracks/hics/hics_je-efesmaroout-lent-weekdays.mp3",
     "markersCount": 0,
-    "audioLength": 143.5950833333333,
     "updatedAt": {
-      "seconds": 1793561341,
-      "nanoseconds": 706000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "hymnId": "je-efesmaroout-lent-weekdays",
-    "markersUrl": "markers/hics/hics_je-efesmaroout-lent-weekdays_markers.txt",
-    "mode": "listen",
-    "lyricsMapping": [],
-    "cantorId": "hics",
-    "lyricsMappingUrl": ""
+    "active": true,
+    "markers": [],
+    "audioLength": 143.5950833333333
   },
   {
     "id": "hics_kata-ni-khoros",
-    "audioUrl": "tracks/hics/hics_kata-ni-khoros.mp3",
     "active": true,
-    "lyricsMapping": [],
-    "cantorId": "hics",
-    "audioLength": 1289.3257,
     "markersCount": 0,
-    "markersUrl": "markers/hics/hics_kata-ni-khoros_markers.txt",
-    "hymnId": "kata-ni-khoros",
+    "audioLength": 1289.3257,
     "mode": "listen",
-    "lyricsMappingUrl": "",
+    "audioUrl": "tracks/hics/hics_kata-ni-khoros.mp3",
+    "lyricsMapping": [],
     "updatedAt": {
-      "seconds": 1793561333,
-      "nanoseconds": 917000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
-    "markers": []
+    "markers": [],
+    "cantorId": "hics",
+    "hymnId": "kata-ni-khoros"
   },
   {
     "id": "hics_mournful-tai-shouri",
-    "markersUrl": "markers/hics/hics_mournful-tai-shouri_markers.txt",
-    "lyricsMapping": [],
-    "lyricsMappingUrl": "",
-    "hymnId": "mournful-tai-shouri",
-    "markersCount": 0,
-    "updatedAt": {
-      "seconds": 1793561348,
-      "nanoseconds": 342000000
-    },
     "markers": [],
-    "audioUrl": "tracks/hics/hics_mournful-tai-shouri.mp3",
     "audioLength": 564.55835,
     "active": true,
+    "audioUrl": "tracks/hics/hics_mournful-tai-shouri.mp3",
+    "lyricsMapping": [],
     "cantorId": "hics",
-    "mode": "listen"
+    "hymnId": "mournful-tai-shouri",
+    "mode": "listen",
+    "markersCount": 0,
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
   },
   {
     "id": "hics_omonogenees",
-    "hymnId": "omonogenees",
-    "markersCount": 0,
-    "markersUrl": "markers/hics/hics_omonogenees_markers.txt",
-    "audioLength": 672.104475,
-    "markers": [],
-    "audioUrl": "tracks/hics/hics_omonogenees.mp3",
-    "lyricsMapping": [],
-    "active": true,
     "updatedAt": {
-      "seconds": 1793561350,
-      "nanoseconds": 913000000
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
     },
+    "lyricsMapping": [],
+    "audioUrl": "tracks/hics/hics_omonogenees.mp3",
+    "audioLength": 672.104475,
+    "hymnId": "omonogenees",
     "cantorId": "hics",
-    "lyricsMappingUrl": "",
+    "active": true,
+    "markersCount": 0,
+    "markers": [],
     "mode": "listen"
   },
   {
     "id": "hics_ondos",
+    "hymnId": "ondos",
     "audioUrl": "tracks/hics/hics_ondos.mp3",
-    "updatedAt": {
-      "seconds": 1793561351,
-      "nanoseconds": 915000000
-    },
-    "mode": "learn",
+    "lyricsMapping": [
+      0,
+      9,
+      18,
+      23,
+      28,
+      33,
+      38,
+      43,
+      48
+    ],
     "markersCount": 52,
-    "active": true,
-    "markersUrl": "markers/hics/hics_ondos_markers.txt",
+    "mode": "learn",
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    },
+    "cantorId": "hics",
     "audioLength": 1689.44325,
     "markers": [
       11.020408,
@@ -5024,37 +5095,22 @@
       1246.036281,
       1269.716553
     ],
-    "lyricsMappingUrl": "markers/hics/hics_ondos_lyrics_markers.txt",
-    "cantorId": "hics",
-    "hymnId": "ondos",
-    "lyricsMapping": [
-      0,
-      9,
-      18,
-      23,
-      28,
-      33,
-      38,
-      43,
-      48
-    ]
+    "active": true
   },
   {
     "id": "hics_pi-mairomi",
-    "markersCount": 0,
-    "markers": [],
     "hymnId": "pi-mairomi",
     "lyricsMapping": [],
     "audioUrl": "tracks/hics/hics_pi-mairomi.mp3",
     "mode": "listen",
-    "audioLength": 390.4783333333334,
-    "updatedAt": {
-      "seconds": 1793561358,
-      "nanoseconds": 325000000
-    },
-    "lyricsMappingUrl": "",
     "cantorId": "hics",
+    "markersCount": 0,
+    "markers": [],
+    "audioLength": 390.4783333333334,
     "active": true,
-    "markersUrl": "markers/hics/hics_pi-mairomi_markers.txt"
+    "updatedAt": {
+      "seconds": 1794788286,
+      "nanoseconds": 477000000
+    }
   }
 ]
