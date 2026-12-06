@@ -2,30 +2,30 @@
   {
     "id": "cantor-ibrahim",
     "cantorCloudActive": true,
-    "name": "Cantor Ibrahim",
     "active": true,
+    "rank": 1,
+    "name": "Cantor Ibrahim",
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 804000000
-    },
-    "rank": 1
+    }
   },
   {
     "id": "cantor-gad",
-    "cantorCloudActive": true,
+    "name": "Cantor Gad",
+    "rank": 2,
+    "active": true,
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 851000000
     },
-    "rank": 2,
-    "name": "Cantor Gad",
-    "active": true
+    "cantorCloudActive": true
   },
   {
     "id": "cantor-tharwat",
-    "name": "Cantor Tharwat",
     "cantorCloudActive": true,
     "rank": 3,
+    "name": "Cantor Tharwat",
     "active": true,
     "updatedAt": {
       "seconds": 1794022243,
@@ -34,25 +34,25 @@
   },
   {
     "id": "cantor-bola",
-    "active": true,
+    "name": "Cantor Bola",
+    "rank": 4,
     "cantorCloudActive": true,
+    "active": true,
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 941000000
-    },
-    "rank": 4,
-    "name": "Cantor Bola"
+    }
   },
   {
     "id": "cantor-zaher",
+    "name": "Cantor Zaher",
     "rank": 5,
     "updatedAt": {
       "seconds": 1794109436,
       "nanoseconds": 35000000
     },
-    "cantorCloudActive": true,
-    "name": "Cantor Zaher",
-    "active": true
+    "active": true,
+    "cantorCloudActive": true
   },
   {
     "id": "hics",
@@ -60,20 +60,20 @@
       "seconds": 1794022244,
       "nanoseconds": 29000000
     },
-    "name": "HICS",
-    "rank": 6,
     "cantorCloudActive": true,
-    "active": true
+    "active": true,
+    "rank": 6,
+    "name": "HICS"
   },
   {
     "id": "other",
+    "rank": 7,
     "name": "Other",
+    "active": true,
+    "cantorCloudActive": false,
     "updatedAt": {
       "seconds": 1794022244,
       "nanoseconds": 60000000
-    },
-    "active": true,
-    "cantorCloudActive": false,
-    "rank": 7
+    }
   }
 ]

@@ -96,6 +96,112 @@ const REGION_COLORS = [
   'rgba(168, 85, 247, 0.25)',  // purple
 ];
 
+/**
+ * Decodes compressed audio (MP3/M4A/etc.) ONCE via WebAudio into exact PCM samples,
+ * returning BOTH an uncompressed 16-bit RIFF WAV Blob for HTML5 <audio> (which enables
+ * native pitch-preserved 0.5x-2x playback via preservesPitch=true with ZERO MP3 encoder
+ * delay or VBR Xing seek drift) AND high-resolution waveform peaks from the identical buffer.
+ */
+async function decodeToSampleAccurateWavAndPeaks(rawBuffer: ArrayBuffer): Promise<{
+  wavBlob: Blob;
+  peaks: Float32Array;
+  duration: number;
+}> {
+  const AudioCtx = window.AudioContext || (window as any).webkitAudioContext;
+  // 32kHz preserves the full 16kHz vocal chant spectrum while keeping even 45-min WAVs compact
+  const decodeCtx: AudioContext = new AudioCtx({ sampleRate: 32000 });
+  let audioBuffer: AudioBuffer;
+  try {
+    audioBuffer = await decodeCtx.decodeAudioData(rawBuffer);
+  } finally {
+    if (decodeCtx.state !== 'closed') {
+      await decodeCtx.close().catch(() => {});
+    }
+  }
+
+  const numFrames = audioBuffer.length;
+  const sampleRate = audioBuffer.sampleRate;
+  const duration = numFrames / sampleRate;
+  // Keep stereo on normal hymns (<= 12 min); mix down to mono on ultra-long hymns to cap memory
+  const outChannels = audioBuffer.numberOfChannels > 1 && duration <= 720 ? 2 : 1;
+  const ch0 = audioBuffer.getChannelData(0);
+  const ch1 = audioBuffer.numberOfChannels > 1 ? audioBuffer.getChannelData(1) : null;
+
+  // 1. Compute high-res peaks (500 peaks/sec = 2ms resolution) from the exact same PCM samples
+  const peakCount = Math.min(numFrames, Math.max(8000, Math.ceil(duration * 500)));
+  const peaks = new Float32Array(peakCount);
+  const samplesPerPeak = numFrames / peakCount;
+  for (let i = 0; i < peakCount; i++) {
+    const start = Math.floor(i * samplesPerPeak);
+    const end = Math.min(numFrames, Math.ceil((i + 1) * samplesPerPeak));
+    let maxAbs = 0;
+    let signedPeak = 0;
+    for (let j = start; j < end; j++) {
+      const v = ch1 ? (ch0[j] + ch1[j]) * 0.5 : ch0[j];
+      const a = v < 0 ? -v : v;
+      if (a > maxAbs) {
+        maxAbs = a;
+        signedPeak = v;
+      }
+    }
+    peaks[i] = signedPeak;
+  }
+
+  // 2. Encode exact PCM samples into a 44-byte RIFF WAVEfmt + 16-bit signed PCM buffer
+  const blockAlign = outChannels * 2;
+  const dataByteLength = numFrames * blockAlign;
+  const wavArrayBuffer = new ArrayBuffer(44 + dataByteLength);
+  const view = new DataView(wavArrayBuffer);
+
+  const writeAscii = (offset: number, str: string) => {
+    for (let i = 0; i < str.length; i++) {
+      view.setUint8(offset + i, str.charCodeAt(i));
+    }
+  };
+
+  writeAscii(0, 'RIFF');
+  view.setUint32(4, 36 + dataByteLength, true);
+  writeAscii(8, 'WAVE');
+  writeAscii(12, 'fmt ');
+  view.setUint32(16, 16, true); // PCM fmt chunk size
+  view.setUint16(20, 1, true); // Format = 1 (Linear PCM)
+  view.setUint16(22, outChannels, true);
+  view.setUint32(24, sampleRate, true);
+  view.setUint32(28, sampleRate * blockAlign, true);
+  view.setUint16(32, blockAlign, true);
+  view.setUint16(34, 16, true); // 16-bit PCM
+  writeAscii(36, 'data');
+  view.setUint32(40, dataByteLength, true);
+
+  const pcm16 = new Int16Array(wavArrayBuffer, 44);
+  if (outChannels === 2 && ch1) {
+    let offset = 0;
+    for (let i = 0; i < numFrames; i++) {
+      const l = ch0[i] <= -1 ? -1 : ch0[i] >= 1 ? 1 : ch0[i];
+      const r = ch1[i] <= -1 ? -1 : ch1[i] >= 1 ? 1 : ch1[i];
+      pcm16[offset++] = l < 0 ? l * 0x8000 : l * 0x7fff;
+      pcm16[offset++] = r < 0 ? r * 0x8000 : r * 0x7fff;
+    }
+  } else if (ch1) {
+    for (let i = 0; i < numFrames; i++) {
+      const m = (ch0[i] + ch1[i]) * 0.5;
+      const c = m <= -1 ? -1 : m >= 1 ? 1 : m;
+      pcm16[i] = c < 0 ? c * 0x8000 : c * 0x7fff;
+    }
+  } else {
+    for (let i = 0; i < numFrames; i++) {
+      const c = ch0[i] <= -1 ? -1 : ch0[i] >= 1 ? 1 : ch0[i];
+      pcm16[i] = c < 0 ? c * 0x8000 : c * 0x7fff;
+    }
+  }
+
+  return {
+    wavBlob: new Blob([wavArrayBuffer], { type: 'audio/wav' }),
+    peaks,
+    duration,
+  };
+}
+
 export function WaveformEditor({
   recording,
   hymn,
@@ -129,6 +235,10 @@ export function WaveformEditor({
   const [duration, setDuration] = useState(recording.audioLength || 0);
   const [zoomLevel, setZoomLevel] = useState(20);
   const [playbackRate, setPlaybackRate] = useState(1);
+  const playbackRateRef = useRef(playbackRate);
+  useEffect(() => {
+    playbackRateRef.current = playbackRate;
+  }, [playbackRate]);
   const [isLooping, setIsLooping] = useState(false);
   const [isMuted, setIsMuted] = useState(false);
 
@@ -967,6 +1077,23 @@ export function WaveformEditor({
       primaryLabelInterval: 10,
     });
 
+    const applyPitchPreservedRate = (rate: number) => {
+      try {
+        const media = ws.getMediaElement();
+        if (media) {
+          media.preservesPitch = true;
+          (media as any).mozPreservesPitch = true;
+          (media as any).webkitPreservesPitch = true;
+        }
+        ws.setPlaybackRate(rate, true);
+        if (media) {
+          media.preservesPitch = true;
+          (media as any).mozPreservesPitch = true;
+          (media as any).webkitPreservesPitch = true;
+        }
+      } catch (_) {}
+    };
+
     const ws = WaveSurfer.create({
       container: containerRef.current,
       waveColor: '#64748b',
@@ -975,8 +1102,6 @@ export function WaveformEditor({
       cursorWidth: 0,
       height: 130,
       minPxPerSec: zoomLevel,
-      sampleRate: 22050,
-      backend: 'WebAudio',
       plugins: [regionsPlugin, timelinePlugin],
       dragToSeek: false,
       interact: false,
@@ -1000,17 +1125,7 @@ export function WaveformEditor({
         durationRef.current = audioDur;
         setDuration(audioDur);
       }
-      try {
-        ws.setPlaybackRate(playbackRate, true);
-        const media = ws.getMediaElement();
-        if (media) {
-          media.preservesPitch = true;
-          (media as any).mozPreservesPitch = true;
-          (media as any).webkitPreservesPitch = true;
-        }
-      } catch (err) {
-        // Ignore
-      }
+      applyPitchPreservedRate(playbackRateRef.current);
       syncRegionsRef.current(markersRef.current, selectedMarkerIdx);
       setTimeout(() => {
         if (!isDisposed) {
@@ -1032,6 +1147,7 @@ export function WaveformEditor({
     });
 
     ws.on('play', () => {
+      applyPitchPreservedRate(playbackRateRef.current);
       isPlayingRef.current = true;
       setIsPlaying(true);
     });
@@ -1076,23 +1192,20 @@ export function WaveformEditor({
       }
     });
 
-    // Fetch audio blob cleanly with AbortController and pass directly to ws.loadBlob()
-    // (Avoids WaveSurfer v7's internal d.fetchBlob double-response-clone stream leak on large tracks)
+    // Fetch audio cleanly, decode ONCE to exact PCM, and feed WaveSurfer an uncompressed
+    // RIFF WAV Blob + pre-computed peaks so HTML5 <audio> preserves pitch at 0.5x-2x
+    // with 100% sample-accurate alignment (zero MP3 encoder delay or VBR seek drift).
     (async () => {
       try {
         const res = await fetch(audioSrc, { signal: abortCtrl.signal });
         if (!res.ok) {
           throw new Error(`HTTP ${res.status}: Failed to fetch audio stream`);
         }
-        const blob = await res.blob();
+        const rawBuffer = await res.arrayBuffer();
         if (isDisposed || abortCtrl.signal.aborted) return;
-        const audioBlob =
-          blob.type && blob.type.startsWith('audio/')
-            ? blob
-            : new Blob([blob], { type: 'audio/mpeg' });
-        // Do NOT pass custom duration as 3rd argument: let WaveSurfer await WebAudio decode
-        // and derive exact sample-accurate duration from the decoded PCM AudioBuffer.
-        await ws.loadBlob(audioBlob);
+        const { wavBlob, peaks } = await decodeToSampleAccurateWavAndPeaks(rawBuffer);
+        if (isDisposed || abortCtrl.signal.aborted) return;
+        await ws.loadBlob(wavBlob, [peaks]);
       } catch (err: any) {
         if (isDisposed || abortCtrl.signal.aborted || err?.name === 'AbortError') return;
         console.error('Failed to load audio blob into WaveSurfer:', err);
