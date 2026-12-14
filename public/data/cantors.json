@@ -2,9 +2,9 @@
   {
     "id": "cantor-ibrahim",
     "cantorCloudActive": true,
-    "active": true,
-    "rank": 1,
     "name": "Cantor Ibrahim",
+    "rank": 1,
+    "active": true,
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 804000000
@@ -12,68 +12,68 @@
   },
   {
     "id": "cantor-gad",
-    "name": "Cantor Gad",
-    "rank": 2,
-    "active": true,
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 851000000
     },
+    "name": "Cantor Gad",
+    "active": true,
+    "rank": 2,
     "cantorCloudActive": true
   },
   {
     "id": "cantor-tharwat",
-    "cantorCloudActive": true,
     "rank": 3,
-    "name": "Cantor Tharwat",
-    "active": true,
+    "cantorCloudActive": true,
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 893000000
-    }
+    },
+    "active": true,
+    "name": "Cantor Tharwat"
   },
   {
     "id": "cantor-bola",
-    "name": "Cantor Bola",
     "rank": 4,
-    "cantorCloudActive": true,
-    "active": true,
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 941000000
-    }
+    },
+    "cantorCloudActive": true,
+    "name": "Cantor Bola",
+    "active": true
   },
   {
     "id": "cantor-zaher",
-    "name": "Cantor Zaher",
-    "rank": 5,
     "updatedAt": {
       "seconds": 1794109436,
       "nanoseconds": 35000000
     },
-    "active": true,
-    "cantorCloudActive": true
+    "name": "Cantor Zaher",
+    "rank": 5,
+    "cantorCloudActive": true,
+    "active": true
   },
   {
     "id": "hics",
+    "rank": 6,
+    "active": true,
+    "cantorCloudActive": true,
+    "name": "HICS",
     "updatedAt": {
       "seconds": 1794022244,
       "nanoseconds": 29000000
-    },
-    "cantorCloudActive": true,
-    "active": true,
-    "rank": 6,
-    "name": "HICS"
+    }
   },
   {
     "id": "other",
-    "rank": 7,
-    "name": "Other",
-    "active": true,
-    "cantorCloudActive": false,
     "updatedAt": {
       "seconds": 1794022244,
       "nanoseconds": 60000000
-    }
+    },
+    "name": "Other",
+    "active": true,
+    "rank": 7,
+    "cantorCloudActive": false
   }
 ]

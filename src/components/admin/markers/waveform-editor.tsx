@@ -248,6 +248,21 @@ export function WaveformEditor({
   const [selectedMarkerIdx, setSelectedMarkerIdx] = useState<number | null>(null);
   const [hasUnsavedChanges, setHasUnsavedChanges] = useState(false);
 
+  // Hazzat training labels state: [startSec, endSec] spans (press & hold H, release at pause)
+  const [hazzatSpans, setHazzatSpans] = useState<[number, number][]>(() => {
+    if (typeof window === 'undefined') return [];
+    try {
+      const raw = window.localStorage.getItem(`cantor_hazzat_labels_${recording.id}`);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed?.hazzat)) return parsed.hazzat;
+      }
+    } catch {}
+    return [];
+  });
+  const [isHoldingHazza, setIsHoldingHazza] = useState(false);
+  const hazzaHoldStartRef = useRef<number | null>(null);
+
   // Undo / Redo history state
   interface StudioSnapshot {
     markers: number[];
@@ -268,6 +283,15 @@ export function WaveformEditor({
       setUndoStack([]);
       setRedoStack([]);
       setHasUnsavedChanges(false);
+      try {
+        const raw = window.localStorage.getItem(`cantor_hazzat_labels_${recording.id}`);
+        const parsed = raw ? JSON.parse(raw) : null;
+        setHazzatSpans(Array.isArray(parsed?.hazzat) ? parsed.hazzat : []);
+      } catch {
+        setHazzatSpans([]);
+      }
+      hazzaHoldStartRef.current = null;
+      setIsHoldingHazza(false);
     }
   }, [recording.id, recording.audioLength]);
 
@@ -1358,6 +1382,94 @@ export function WaveformEditor({
     setHasUnsavedChanges(true);
   }, [currentTime, markers, recordSnapshot]);
 
+  const persistHazzatSpans = useCallback(
+    (next: [number, number][]) => {
+      try {
+        if (next.length === 0) {
+          window.localStorage.removeItem(`cantor_hazzat_labels_${recording.id}`);
+        } else {
+          window.localStorage.setItem(
+            `cantor_hazzat_labels_${recording.id}`,
+            JSON.stringify({
+              recordingId: recording.id,
+              hymnId: recording.hymnId || hymn?.id || '',
+              hymnName: hymn?.name || '',
+              cantorId: recording.cantorId || '',
+              audioUrl: recording.audioUrl || '',
+              hazzat: next,
+            })
+          );
+        }
+      } catch {}
+    },
+    [recording.id, recording.hymnId, recording.cantorId, recording.audioUrl, hymn?.id, hymn?.name]
+  );
+
+  const startHazzaHold = useCallback(() => {
+    if (hazzaHoldStartRef.current !== null) return;
+    const liveTime = wavesurferRef.current?.getCurrentTime() ?? currentTime;
+    hazzaHoldStartRef.current = Math.round(liveTime * 1000) / 1000;
+    setIsHoldingHazza(true);
+  }, [currentTime]);
+
+  const endHazzaHold = useCallback(() => {
+    const startT = hazzaHoldStartRef.current;
+    if (startT === null) return;
+    hazzaHoldStartRef.current = null;
+    setIsHoldingHazza(false);
+    const liveTime = wavesurferRef.current?.getCurrentTime() ?? currentTime;
+    const endT = Math.max(startT + 0.05, Math.round(liveTime * 1000) / 1000);
+    setHazzatSpans(prev => {
+      const next: [number, number][] = [...prev, [startT, endT] as [number, number]].sort(
+        (a, b) => a[0] - b[0]
+      );
+      persistHazzatSpans(next);
+      return next;
+    });
+  }, [currentTime, persistHazzatSpans]);
+
+  const handleUndoLastHazza = useCallback(() => {
+    setHazzatSpans(prev => {
+      if (prev.length === 0) return prev;
+      const next = prev.slice(0, -1);
+      persistHazzatSpans(next);
+      return next;
+    });
+  }, [persistHazzatSpans]);
+
+  const handleClearHazzat = useCallback(() => {
+    setHazzatSpans([]);
+    persistHazzatSpans([]);
+  }, [persistHazzatSpans]);
+
+  const handleExportAllHazzat = useCallback(() => {
+    const items: any[] = [];
+    try {
+      for (let i = 0; i < window.localStorage.length; i++) {
+        const key = window.localStorage.key(i);
+        if (key && key.startsWith('cantor_hazzat_labels_')) {
+          const raw = window.localStorage.getItem(key);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed?.hazzat) && parsed.hazzat.length > 0) {
+              items.push(parsed);
+            }
+          }
+        }
+      }
+    } catch {}
+    if (items.length === 0) return;
+    const blob = new Blob([JSON.stringify({ recordings: items }, null, 2)], {
+      type: 'application/json',
+    });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'hazzat_training_labels.json';
+    a.click();
+    URL.revokeObjectURL(url);
+  }, []);
+
   // Nudge selected marker by milliseconds
   const nudgeMarker = useCallback((deltaMs: number) => {
     if (selectedMarkerIdx === null || selectedMarkerIdx < 0 || selectedMarkerIdx >= markers.length) return;
@@ -1636,6 +1748,11 @@ export function WaveformEditor({
       } else if (e.code === 'KeyM') {
         e.preventDefault();
         dropMarkerAtCurrentTime();
+      } else if (e.code === 'KeyH') {
+        e.preventDefault();
+        if (!e.repeat) {
+          startHazzaHold();
+        }
       } else if (e.code === 'KeyL') {
         e.preventDefault();
         setIsLooping(prev => !prev);
@@ -1671,11 +1788,25 @@ export function WaveformEditor({
       }
     };
 
+    const handleKeyUp = (e: KeyboardEvent) => {
+      if (e.code === 'KeyH') {
+        endHazzaHold();
+      }
+    };
+
     window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+    window.addEventListener('keyup', handleKeyUp);
+    window.addEventListener('blur', endHazzaHold);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('keyup', handleKeyUp);
+      window.removeEventListener('blur', endHazzaHold);
+    };
   }, [
     togglePlay,
     dropMarkerAtCurrentTime,
+    startHazzaHold,
+    endHazzaHold,
     seekRelative,
     jumpToPrevMarker,
     jumpToNextMarker,
@@ -1992,6 +2123,47 @@ export function WaveformEditor({
             <Download className="w-3.5 h-3.5" />
             Export (.txt)
           </Button>
+
+          {/* Hazzat Training Spans (Press & Hold H, Release at Pause) */}
+          <div
+            className={`flex items-center gap-1.5 px-2.5 py-1 rounded-md border text-xs transition-colors ${
+              isHoldingHazza
+                ? 'border-amber-600 bg-amber-500/30 dark:border-amber-400'
+                : 'border-amber-600/40 bg-amber-500/15 dark:border-amber-400/40'
+            }`}
+          >
+            <span className="font-semibold text-amber-900 dark:text-amber-200">
+              {isHoldingHazza ? 'Holding H...' : `Hazzat (Hold H): ${hazzatSpans.length}`}
+            </span>
+            {hazzatSpans.length > 0 && (
+              <>
+                <button
+                  type="button"
+                  onClick={handleUndoLastHazza}
+                  className="px-1.5 py-0.5 rounded hover:bg-amber-500/25 text-amber-900 dark:text-amber-200 font-medium"
+                  title="Undo last hazza"
+                >
+                  Undo
+                </button>
+                <button
+                  type="button"
+                  onClick={handleClearHazzat}
+                  className="px-1.5 py-0.5 rounded hover:bg-red-500/20 text-red-700 dark:text-red-300 font-medium"
+                  title="Clear hazzat for this recording"
+                >
+                  Clear
+                </button>
+              </>
+            )}
+            <button
+              type="button"
+              onClick={handleExportAllHazzat}
+              className="px-2 py-0.5 rounded bg-amber-600 hover:bg-amber-700 text-white font-semibold"
+              title="Download all labeled hazzat across hymns as JSON"
+            >
+              Export JSON
+            </button>
+          </div>
 
           {/* Save to Cloud */}
           <Button

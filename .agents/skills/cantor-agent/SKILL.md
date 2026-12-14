@@ -195,7 +195,9 @@ npx tsx src/scripts/publish-hymn.ts \
   --lyrics-mapping-file "staging/markers/cantor-gad/cantor-gad_tenen_lyrics_markers.txt" \
   --mode "learn"
 ```
-> **STRICT RULE ON DESCRIPTIONS**: Never pass `--description` or auto-generate/fabricate descriptions for any hymn, season, or cantor unless the exact description text was explicitly supplied by the user. Always leave `description` empty (`""`) by default.
+> **STRICT RULE ON DESCRIPTIONS & SCHEMA**:
+> - **Never add descriptions** (neither via `--description` nor in direct Firestore scripts) unless the user explicitly provides the exact description text. Always leave `description: ""` by default.
+> - **Always use canonical `genreId: string[]`** on Firestore hymn documents (never `genres` or `genreIds`).
 *This script automatically:*
 - Uploads audio track and marker text files to Firebase Storage.
 - Reads and inlines lyrics from `staging/lyrics/{coptic,english,arabic}/<hymnId>_*.md`.

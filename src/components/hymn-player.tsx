@@ -918,10 +918,18 @@ export function HymnPlayer({
   }, [isRepeat, isPlaying, isSeeking, seek]);
 
   const handleEnded = useCallback(() => {
-    if (onEnded) {
-        onEnded();
+    if (isRepeat && loopSectionRef.current) {
+      const audio = audioRef.current;
+      seek(loopSectionRef.current.start);
+      if (audio && audio.paused) {
+        audio.play().catch(() => {});
+      }
+      return;
     }
-  }, [onEnded]);
+    if (onEnded) {
+      onEnded();
+    }
+  }, [isRepeat, seek, onEnded]);
 
   const handleLoadedData = () => {
     const audio = audioRef.current;

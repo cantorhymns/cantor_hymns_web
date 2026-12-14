@@ -1,114 +1,146 @@
 [
   {
     "id": "kiahk",
-    "icon": "Cross",
-    "content": "subGenre:Raising of Incense\nintro-doxologies-kiahk\ndoxology-1-kiahk\ndoxology-2-kiahk\ndoxology-3-kiahk\ndoxology-4-kiahk\ndoxology-5-kiahk\ndoxology-6-kiahk\ndoxology-gabriel-kiahk\nsubGenre:Liturgy\npsalm-150-kiahk\nje-efesmaroout-kiahk-weekdays\nti-parthenos-kiahk-weekdays\nje-efesmaroout-kiahk-weekends\nef-emepsha-ghar-kiahk-weekends\npraxis-response-kiahk-1\npraxis-response-kiahk-2\npraxis-response-kiahk-4\nkiahk-mohayar\naspasmos-adam-kiahk-1\naspasmos-vatos-kiahk-1\naspasmos-adam-kiahk-2\naspasmos-vatos-kiahk-2\nannual-aspasmos-adam\naspasmos-vatos-kiahk-3\naspasmos-adam-kiahk-4\nsubGenre:Vespers Praises\nalleluia-al-asr\nroumi-1\nmoaqab-1\nroumi-2\nmoaqab-2\nroumi-3\nmoaqab-3\nroumi-4\nmoaqab-4\nroumi-5\nmoaqab-5\nroumi-6\nmoaqab-6\nroumi-7\nmoaqab-7\naretenthonti-kiahk\nroumi-8\nmoaqab-8\nroumi-9\nmoaqab-9\nsherat-kiahk\ntarh\nsubGenre:Midnight Praises\ntenen",
-    "name": "Kiahk",
-    "active": true,
-    "updatedAt": {
-      "seconds": 1796074958,
-      "nanoseconds": 929000000
-    },
     "backgroundUrl": "genres/backgrounds/Kiahk1.jpeg",
-    "contentUrl": "genres/content/kiahk_content.txt",
+    "updatedAt": {
+      "seconds": 1796929500,
+      "nanoseconds": 567000000
+    },
     "cantorCloudActive": true,
+    "active": true,
+    "contentUrl": "genres/content/kiahk_content.txt",
+    "rank": 1,
+    "name": "Kiahk",
     "description": "",
-    "rank": 1
+    "content": "subGenre:Raising of Incense\nintro-doxologies-kiahk\ndoxology-1-kiahk\ndoxology-2-kiahk\ndoxology-3-kiahk\ndoxology-4-kiahk\ndoxology-5-kiahk\ndoxology-gabriel-kiahk\nsubGenre:Liturgy\npsalm-150-kiahk\nje-efesmaroout-kiahk-weekdays\nti-parthenos-kiahk-weekdays\nje-efesmaroout-kiahk-weekends\nef-emepsha-ghar-kiahk-weekends\npraxis-response-kiahk-1\npraxis-response-kiahk-2\npraxis-response-kiahk-4\nkiahk-mohayar\naspasmos-adam-kiahk-1\naspasmos-vatos-kiahk-1\naspasmos-adam-kiahk-2\naspasmos-vatos-kiahk-2\nannual-aspasmos-adam\naspasmos-vatos-kiahk-3\naspasmos-adam-kiahk-4\nsubGenre:Vespers Praises\nalleluia-al-asr\nroumi-1\nmoaqab-1\nroumi-2\nmoaqab-2\nroumi-3\nmoaqab-3\nroumi-4\nmoaqab-4\nroumi-5\nmoaqab-5\nroumi-6\nmoaqab-6\nroumi-7\nmoaqab-7\naretenthonti-kiahk\nroumi-8\nmoaqab-8\nroumi-9\nmoaqab-9\nsherat-kiahk\ntarh\nsubGenre:Midnight Praises\nmajor-hos\ntenoweh-ensok-kiahk\ntenen",
+    "icon": "Cross"
   },
   {
     "id": "nativity",
-    "icon": "Cross",
-    "description": "",
-    "contentUrl": "genres/content/nativity_content.txt",
+    "active": true,
+    "content": "genethlion",
+    "cantorCloudActive": true,
     "updatedAt": {
       "seconds": 1794028875,
       "nanoseconds": 801000000
     },
+    "rank": 2,
     "backgroundUrl": "genres/backgrounds/Nativity2.jpeg",
     "name": "Nativity",
-    "active": true,
-    "cantorCloudActive": true,
-    "content": "genethlion",
-    "rank": 2
+    "icon": "Cross",
+    "description": "",
+    "contentUrl": "genres/content/nativity_content.txt"
   },
   {
     "id": "lent",
+    "cantorCloudActive": true,
     "contentUrl": "genres/content/lent_content.txt",
-    "icon": "Cross",
-    "updatedAt": {
-      "seconds": 1794028875,
-      "nanoseconds": 907000000
-    },
+    "description": "",
     "backgroundUrl": "genres/backgrounds/Lent2.jpeg",
     "name": "Lent",
+    "icon": "Cross",
+    "content": "subGenre:Liturgy Weekdays\nkyrie-eleison-lent\nentho-te-ti-shouri\nshare-ephnouti\npsalm-150-lent-weekdays\nje-efesmaroout-lent-weekdays\npi-mairomi\nsomatos\naspasmos-watos-lent-1\nsubGenre:Liturgy Weekends\nmeghalo\nou-nishti\naspasmos-watos-lent-1\nsubGenre:Vespers Praises\nalleluia-al-asr\naretenthonti-lent\nsherat-lent\ntarh\nsubGenre:Midnight Praises\nmajor-hos",
+    "updatedAt": {
+      "seconds": 1797211327,
+      "nanoseconds": 645000000
+    },
     "active": true,
-    "description": "",
-    "content": "subGenre:General\naspasmos-watos-lent-1\nsubGenre:Liturgy Weekdays\nkyrie-eleison-lent\nentho-te-ti-shouri\nshare-ephnouti\npsalm-150-lent-weekdays\nje-efesmaroout-lent-weekdays\npi-mairomi\nsomatos\nsubGenre:Liturgy Weekends\nmeghalo\nou-nishti\nsubGenre:Vespers Praises\nalleluia-al-asr\naretenthonti-lent\nsherat-lent\ntarh",
-    "cantorCloudActive": true,
     "rank": 3
   },
   {
     "id": "lazarus-saturday",
-    "active": true,
-    "name": "Lazarus Saturday",
-    "icon": "Cross",
-    "content": "verses-of-cymbals-lazarus-saturday\ndoxology-lazarus-saturday\npraxis-response-lazarus-saturday\ngospel-response-matins-lazarus-saturday\ngospel-response-liturgy-lazarus-saturday\nlazaros-amou",
     "updatedAt": {
       "seconds": 1794028876,
       "nanoseconds": 14000000
     },
-    "cantorCloudActive": true,
-    "rank": 4,
-    "backgroundUrl": "genres/backgrounds/LazarusSaturday1.jpeg",
     "contentUrl": "genres/content/lazarus-saturday_content.txt",
+    "content": "verses-of-cymbals-lazarus-saturday\ndoxology-lazarus-saturday\npraxis-response-lazarus-saturday\ngospel-response-matins-lazarus-saturday\ngospel-response-liturgy-lazarus-saturday\nlazaros-amou",
+    "description": "",
+    "rank": 4,
+    "cantorCloudActive": true,
+    "name": "Lazarus Saturday",
+    "active": true,
+    "backgroundUrl": "genres/backgrounds/LazarusSaturday1.jpeg",
+    "icon": "Cross"
+  },
+  {
+    "id": "palm-sunday",
+    "cantorCloudActive": true,
+    "icon": "Cross",
+    "updatedAt": {
+      "seconds": 1796929925,
+      "nanoseconds": 189000000
+    },
+    "name": "Palm Sunday",
+    "active": true,
+    "contentUrl": "genres/content/palm-sunday_content.txt",
+    "content": "major-evlogimenos",
+    "backgroundUrl": "genres/backgrounds/PalmSunday.jpeg",
+    "rank": 5,
     "description": ""
   },
   {
     "id": "holy-week",
-    "backgroundUrl": "genres/backgrounds/HolyWeek2.jpeg",
-    "name": "Holy Week",
-    "icon": "Cross",
-    "content": "subGenre:General\nke-eperto\nethvetee-general-funeral\nmournful-agios\noukatee\nsubGenre:Covenant Thursday\npraxeon-ton\nyodas\navechnon\nsubGenre:Good Friday\nmournful-tai-shouri\nphai-etaf-enf\nti-epistolee\nomonogenees\nmournful-ti-shouri\nethvetee-good-friday\npek-ethronos\ngholghotha\nsubGenre:Bright Saturday\nanok-pe-pi-kouji\nere-pi-esmou\ntribes\nstones\npanouti",
-    "cantorCloudActive": true,
     "updatedAt": {
-      "seconds": 1794028876,
-      "nanoseconds": 114000000
+      "seconds": 1796929491,
+      "nanoseconds": 6000000
     },
+    "name": "Holy Week",
+    "content": "subGenre:General\nke-eperto\nethvetee-general-funeral\nmournful-agios\noukatee\nsubGenre:Covenant Thursday\npraxeon-ton\nyodas\navechnon\nsubGenre:Good Friday\nmournful-tai-shouri\nphai-etaf-enf\nti-epistolee\nomonogenees\nmournful-ti-shouri\nethvetee-good-friday\npek-ethronos\ngholghotha\nsubGenre:Bright Saturday\nanok-pe-pi-kouji\nere-pi-esmou\ntribes\nstones\npanouti",
+    "icon": "Cross",
+    "cantorCloudActive": true,
+    "contentUrl": "genres/content/holy-week_content.txt",
     "description": "",
-    "rank": 5,
     "active": true,
-    "contentUrl": "genres/content/holy-week_content.txt"
+    "rank": 6,
+    "backgroundUrl": "genres/backgrounds/HolyWeek2.jpeg"
   },
   {
     "id": "resurrection",
-    "icon": "Cross",
-    "description": "",
-    "backgroundUrl": "genres/backgrounds/Resurrection1.jpeg",
+    "name": "Resurrection",
     "updatedAt": {
-      "seconds": 1794028876,
-      "nanoseconds": 184000000
+      "seconds": 1796929491,
+      "nanoseconds": 144000000
     },
     "contentUrl": "genres/content/resurrection_content.txt",
-    "name": "Resurrection",
-    "active": true,
     "content": "khristos-anesti-major\nkhristos-anesti-minor\nton-seena\ntou-lithou\nteen-anastaseen\nkata-ni-khoros\nkata-ni-khoros-distribution",
+    "icon": "Cross",
     "cantorCloudActive": true,
-    "rank": 6
+    "description": "",
+    "backgroundUrl": "genres/backgrounds/Resurrection1.jpeg",
+    "rank": 7,
+    "active": true
   },
   {
     "id": "apostles-fast",
+    "backgroundUrl": "genres/backgrounds/ApostlesFast.webp",
+    "updatedAt": {
+      "seconds": 1796929491,
+      "nanoseconds": 313000000
+    },
+    "cantorCloudActive": true,
+    "active": true,
+    "contentUrl": "genres/content/apostles-fast_content.txt",
+    "rank": 8,
     "name": "Apostles' Fast",
     "description": "",
     "content": "ondos\nenthoten-dhe\nniroumi",
+    "icon": "Cross"
+  },
+  {
+    "id": "midnight-praises",
+    "contentUrl": "genres/content/midnight-praises_content.txt",
+    "rank": 9,
+    "backgroundUrl": "genres/backgrounds/MidnightPraises.jpg",
     "active": true,
-    "contentUrl": "genres/content/apostles-fast_content.txt",
-    "icon": "Cross",
-    "rank": 7,
-    "cantorCloudActive": true,
     "updatedAt": {
-      "seconds": 1794028876,
-      "nanoseconds": 315000000
+      "seconds": 1796929500,
+      "nanoseconds": 137000000
     },
-    "backgroundUrl": "genres/backgrounds/ApostlesFast.webp"
+    "name": "Midnight Praises",
+    "description": "",
+    "content": "esmou-epchois\nhos-erof\narihoou-chasf\nmajor-teoi-enhikanos",
+    "icon": "Cross",
+    "cantorCloudActive": true
   }
 ]
