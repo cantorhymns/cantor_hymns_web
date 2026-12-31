@@ -1,10 +1,10 @@
 [
   {
     "id": "cantor-ibrahim",
-    "cantorCloudActive": true,
-    "name": "Cantor Ibrahim",
-    "rank": 1,
     "active": true,
+    "name": "Cantor Ibrahim",
+    "cantorCloudActive": true,
+    "rank": 1,
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 804000000
@@ -12,58 +12,58 @@
   },
   {
     "id": "cantor-gad",
+    "cantorCloudActive": true,
+    "rank": 2,
+    "active": true,
+    "name": "Cantor Gad",
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 851000000
-    },
-    "name": "Cantor Gad",
-    "active": true,
-    "rank": 2,
-    "cantorCloudActive": true
+    }
   },
   {
     "id": "cantor-tharwat",
-    "rank": 3,
-    "cantorCloudActive": true,
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 893000000
     },
     "active": true,
-    "name": "Cantor Tharwat"
+    "name": "Cantor Tharwat",
+    "rank": 3,
+    "cantorCloudActive": true
   },
   {
     "id": "cantor-bola",
-    "rank": 4,
+    "cantorCloudActive": true,
+    "name": "Cantor Bola",
     "updatedAt": {
       "seconds": 1794022243,
       "nanoseconds": 941000000
     },
-    "cantorCloudActive": true,
-    "name": "Cantor Bola",
-    "active": true
+    "active": true,
+    "rank": 4
   },
   {
     "id": "cantor-zaher",
+    "name": "Cantor Zaher",
+    "active": true,
     "updatedAt": {
       "seconds": 1794109436,
       "nanoseconds": 35000000
     },
-    "name": "Cantor Zaher",
     "rank": 5,
-    "cantorCloudActive": true,
-    "active": true
+    "cantorCloudActive": true
   },
   {
     "id": "hics",
-    "rank": 6,
-    "active": true,
-    "cantorCloudActive": true,
     "name": "HICS",
     "updatedAt": {
       "seconds": 1794022244,
       "nanoseconds": 29000000
-    }
+    },
+    "rank": 6,
+    "cantorCloudActive": true,
+    "active": true
   },
   {
     "id": "other",
@@ -73,7 +73,7 @@
     },
     "name": "Other",
     "active": true,
-    "rank": 7,
-    "cantorCloudActive": false
+    "cantorCloudActive": false,
+    "rank": 7
   }
 ]
