@@ -1,0 +1,1 @@
+{"postStartCommand":"nohup sudo tailscaled >/tmp/tailscaled.log 2>&1 &"}
